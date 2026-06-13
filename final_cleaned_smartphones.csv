@@ -1,0 +1,862 @@
+brand,model name,price,spec score,Internal storage,RAM,Cores,Processor name,Battery capacity,Charging speed,Charging type,screen_size,resolution_width,resolution_height,refresh_rate,display_type,Speed(GHz),front_camera_count,rear_camera_count,main_rear_camera_mp,front_camera_mp
+motorola,motorola edge 40 neo,22999.0,83.0,128,8,Octa Core,Dimensity 7030,5000,68.0,Fast Charging,6.55,1080,2400,144.0,Punch Hole,2.5,1,2,50,32
+motorola,motorola moto g54 5g,13999.0,84.0,128,8,Octa Core,Dimensity 7020,6000,33.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.2,1,2,50,16
+oppo,oppo reno 8t,27990.0,86.0,128,8,Octa Core,Snapdragon 695,4800,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.2,1,3,108,32
+samsung,samsung galaxy a73 5g (8gb ram + 256gb),19439.0,79.0,256,8,Octa Core,Snapdragon 778G,5000,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,4,108,32
+oneplus,oneplus nord ce 3 5g,25099.0,84.0,128,8,Octa Core,Snapdragon  782G,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.7,1,3,50,16
+motorola,motorola moto g54 5g (12gb ram +256gb),15999.0,85.0,256,12,Octa Core,Dimensity 7020,6000,33.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.2,1,2,50,16
+vivo,vivo t2 pro 5g,23999.0,81.0,128,8,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,2,64,16
+xiaomi,xiaomi redmi 12 5g,11999.0,75.0,128,4,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+motorola,motorola edge 40 neo (12gb ram + 256gb),24999.0,85.0,256,12,Octa Core,Dimensity 7030,5000,68.0,Fast Charging,6.55,1080,2400,144.0,Punch Hole,2.5,1,2,50,32
+oneplus,oneplus nord ce 3 lite 5g,19722.0,85.0,128,8,Octa Core,Snapdragon 695 5G,5000,67.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+vivo,vivo v29,31865.0,85.0,128,8,Octa Core,Snapdragon 778G,4600,80.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,2.4,1,3,50,50
+samsung,samsung galaxy f54,24385.0,89.0,256,8,Octa Core,Exynos 1380,6000,25.0,Fast Charging,6.7,1080,2408,120.0,Punch Hole,2.4,1,3,108,32
+realme,realme narzo 60 5g,14999.0,82.0,128,8,Octa Core,Dimensity 6020,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.2,1,2,64,16
+vivo,vivo t2x 5g (6gb ram + 128gb),12999.0,78.0,128,6,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.2,1,2,50,8
+samsung,samsung galaxy s21 fe 5g,30999.0,87.0,128,8,Octa Core,Exynos  2100,4500,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.9,1,3,12,32
+motorola,motorola edge 40 5g,26999.0,87.0,256,8,Octa Core,Dimensity 8020,4400,68.0,Fast Charging,6.55,1080,2400,144.0,Punch Hole,2.6,1,2,50,32
+xiaomi,xiaomi redmi 12 5g (8gb ram + 256gb),14999.0,80.0,256,8,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+xiaomi,xiaomi redmi 11 prime (6gb ram + 128gb),5039.0,76.0,128,6,Octa Core,Helio G99,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,3,50,8
+realme,realme 11x 5g,13499.0,79.0,128,6,Octa Core,Dimensity 6100 Plus,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,64,8
+vivo,vivo y200 5g,21999.0,81.0,128,8,Octa Core,Snapdragon 4 Gen1,4800,44.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,2,64,16
+realme,realme 10 pro (8gb ram + 128gb),19999.0,84.0,128,8,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,108,16
+poco,poco m6 pro 5g,9999.0,74.0,64,4,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+realme,realme 11 pro plus,25999.0,87.0,256,8,Octa Core,Dimensity 7050,5000,100.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,200,32
+infinix,infinix note 30 5g (8gb ram + 256gb),14699.0,87.0,256,8,Octa Core,Dimensity 6080,5000,45.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.4,1,3,108,16
+motorola,motorola moto g84 5g,18999.0,86.0,256,12,Octa Core,Snapdragon 695,5000,30.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.2,1,2,50,16
+xiaomi,xiaomi redmi 12 5g (6gb ram + 128gb),12999.0,77.0,128,6,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+realme,realme 11 pro,21999.0,83.0,128,8,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,2,100,16
+samsung,samsung galaxy m34 5g,16499.0,82.0,128,6,Octa Core,Exynos 1280,6000,25.0,Fast Charging,6.5,1080,2340,120.0,Water Drop Notch,2.4,1,3,50,13
+samsung,samsung galaxy s22 ultra 5g,82900.0,79.0,256,12,Octa Core,Snapdragon  8 Gen1,5000,45.0,Fast Charging,6.8,1440,3080,120.0,Punch Hole,3.0,1,4,108,40
+apple,apple iphone 14,56999.0,80.0,128,6,Hexa Core,Bionic A15,3279,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+samsung,samsung galaxy m14 (6gb ram + 128gb),12990.0,79.0,128,6,Octa Core,Exynos 1330,6000,25.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,13
+iqoo,iqoo z7 pro 5g,23999.0,80.0,128,8,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,2,64,16
+oneplus,oneplus 11r 5g,39499.0,85.0,128,8,Octa Core,Snapdragon 8+ Gen1,5000,100.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.2,1,3,50,16
+oppo,oppo reno 10,31980.0,88.0,256,8,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,64,32
+vivo,vivo v29e,25749.0,85.0,128,8,Octa Core,Snapdragon  695,5000,44.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.2,1,2,64,50
+xiaomi,xiaomi redmi 11 prime 5g,6239.0,74.0,64,4,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.2,1,2,50,5
+xiaomi,xiaomi redmi note 12 pro 5g,20999.0,79.0,128,6,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,50,16
+oneplus,oneplus nord ce 3 lite 5g (8gb ram + 256gb),21714.0,86.0,256,8,Octa Core,Snapdragon 695 5G,5000,67.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+oneplus,oneplus nord 3 5g,30579.0,85.0,128,8,Octa Core,Dimensity 9000,5000,80.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.05,1,3,50,16
+realme,realme narzo 60x,11749.0,75.0,128,4,Octa Core,Dimensity 6100 Plus,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,50,8
+oppo,oppo a79 5g,19490.0,80.0,128,8,Octa Core,Dimensity 6020,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.2,1,2,50,8
+vivo,vivo t2x 5g,11999.0,75.0,128,4,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.2,1,2,50,8
+realme,realme 11 5g (8gb ram + 256gb),17499.0,84.0,256,8,Octa Core,Dimensity 6100 Plus,5000,67.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,108,16
+oppo,oppo f21s pro,10845.0,82.0,128,8,Octa Core,Snapdragon  695,4500,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,3,64,16
+samsung,samsung galaxy s21 fe (snapdragon),34999.0,88.0,256,8,Octa Core,Snapdragon 888,4500,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.84,1,3,12,32
+samsung,samsung galaxy s23 ultra 5g,101350.0,79.0,256,12,Octa Core,Snapdragon 8 Gen 2,5000,45.0,Fast Charging,6.8,1440,3088,120.0,Punch Hole,3.36,1,4,200,12
+oneplus,oneplus nord ce 2 lite 5g,16999.0,81.0,128,6,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.59,1080,2412,120.0,Punch Hole,2.2,1,3,64,16
+oneplus,oneplus 11r 5g (18gb ram + 512gb),45999.0,88.0,512,18,Octa Core,Snapdragon 8+ Gen1,5000,100.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.2,1,3,50,16
+samsung,samsung galaxy s22 5g,39999.0,86.0,128,8,Octa Core,Snapdragon  8 Gen1,3700,25.0,Fast Charging,6.1,1080,2340,120.0,Punch Hole,3.0,1,3,50,10
+apple,apple iphone 13,50999.0,78.0,128,4,Hexa Core,Bionic A15,3240,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+poco,poco f5,23999.0,84.0,256,8,Octa Core,Snapdragon 7+ Gen2,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.91,1,3,64,16
+xiaomi,xiaomi redmi 12c,6799.0,70.0,64,4,Octa Core,Helio  G85,5000,33.0,Fast Charging,6.71,720,1650,120.0,Punch Hole,2.0,1,2,50,5
+vivo,vivo v29 pro,39999.0,84.0,256,8,Octa Core,Dimensity  8200,4600,80.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,3.1,1,3,50,50
+samsung,samsung galaxy a34 5g,25999.0,83.0,128,6,Octa Core,Dimensity 1080,5000,25.0,Fast Charging,6.6,1080,2340,120.0,Water Drop Notch,2.6,1,3,48,13
+xiaomi,xiaomi redmi 11 prime 5g (6gb ram + 128gb),7199.0,77.0,128,6,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.2,1,2,50,5
+iqoo,iqoo z7s 5g,15999.0,80.0,128,6,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2388,90.0,Water Drop Notch,2.2,1,2,64,16
+samsung,samsung galaxy s23 fe 5g,51900.0,85.0,128,8,Octa Core,Exynos 2200,4500,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.8,1,3,50,10
+xiaomi,xiaomi redmi note 12 5g,15499.0,77.0,128,4,Octa Core,Snapdragon 4 Gen 1,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,48,13
+samsung,samsung galaxy f34 5g,16499.0,83.0,128,6,Octa Core,Exynos 1280,6000,25.0,Fast Charging,6.5,1080,2340,120.0,Water Drop Notch,2.4,1,3,50,13
+poco,poco m6 pro 5g (6gb ram + 128gb),11999.0,77.0,128,6,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+samsung,samsung galaxy m14,11899.0,77.0,128,4,Octa Core,Exynos 1330,6000,25.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,13
+vivo,vivo v27,28999.0,85.0,128,8,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,3,50,50
+poco,poco x5 pro,18499.0,80.0,128,6,Octa Core,Snapdragon 778G,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.4,1,3,108,16
+vivo,vivo t2 pro 5g (8gb ram + 256gb),24999.0,82.0,256,8,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,2,64,16
+infinix,infinix gt 10 pro,21999.0,88.0,256,8,Octa Core,Dimensity  8050,5000,45.0,Fast Charging,6.67,1080,2460,120.0,Punch Hole,3.0,1,3,108,32
+itel,itel s23 plus,13999.0,78.0,128,8,Octa Core,Tiger  T616,5000,18.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.0,1,2,50,32
+vivo,vivo t2x 5g (8gb ram + 128gb),14999.0,80.0,128,8,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.2,1,2,50,8
+vivo,vivo t2 5g,17999.0,79.0,128,6,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2400,90.0,Water Drop Notch,2.2,1,2,64,16
+oneplus,oneplus nord ce 3 (12gb ram + 256gb),28360.0,85.0,256,12,Octa Core,Snapdragon  782G,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.7,1,3,50,16
+samsung,samsung galaxy a54 5g,33999.0,88.0,128,8,Octa Core,Exynos 1380,5000,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.4,1,3,50,32
+xiaomi,xiaomi redmi k50i (8gb ram + 256gb),14399.0,85.0,256,8,Octa Core,Dimensity  8100,5080,67.0,Fast Charging,6.6,1080,2460,144.0,Punch Hole,2.85,1,3,64,16
+apple,apple iphone 14 plus,63999.0,82.0,128,6,Hexa Core,Bionic A15,4325,33.0,Fast Charging,6.7,1284,2778,120.0,Punch Hole,3.22,1,2,12,12
+xiaomi,xiaomi redmi 12 4g,9299.0,75.0,128,4,Octa Core,Helio G88,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.0,1,3,50,8
+realme,realme 11x 5g (8gb ram + 128gb),15049.0,81.0,128,8,Octa Core,Dimensity 6100 Plus,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,64,8
+infinix,infinix zero 30 5g (12gb ram + 256gb),24999.0,88.0,256,12,Octa Core,Dimensity 8020,5000,68.0,Fast Charging,6.78,1080,2400,144.0,Punch Hole,2.6,1,3,108,50
+motorola,motorola moto g32 (8gb ram + 128gb),10999.0,81.0,128,8,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.4,1,3,50,16
+vivo,vivo v29 (12gb ram + 256gb),35990.0,87.0,256,12,Octa Core,Snapdragon 778G,4600,80.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,2.4,1,3,50,50
+realme,realme 10 pro,11399.0,82.0,128,6,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,108,16
+realme,realme 11 pro plus (12gb ram + 256gb),29448.0,89.0,256,12,Octa Core,Dimensity 7050,5000,100.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,200,32
+realme,realme 11 pro plus (12gb ram + 256gb),29490.0,89.0,256,12,Octa Core,Dimensity 7050,5000,100.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,200,32
+samsung,samsung galaxy a14 5g,14499.0,75.0,64,4,Octa Core,Exynos 1330,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,13
+samsung,samsung galaxy s20 fe 5g,27499.0,88.0,128,8,Octa Core,Snapdragon 865,4500,33.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.84,1,3,12,32
+realme,realme narzo 60x (6gb ram + 128gb),12999.0,78.0,128,6,Octa Core,Dimensity 6100 Plus,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,50,8
+samsung,samsung galaxy f14 5g (6gb ram + 128gb),12490.0,71.0,128,6,Octa Core Processor,Exynos 1330,6000,25.0,Fast Charging,6.6,2408,1080,120.0,Punch Hole,2.3,1,2,50,13
+vivo,vivo y100,16499.0,82.0,128,8,Octa Core,Dimensity  900,4500,44.0,Fast Charging,6.38,1080,2400,90.0,Punch Hole,2.4,1,3,64,16
+apple,apple iphone 15 pro max,159900.0,89.0,256,8,Hexa Core,Bionic  A17 Pro,4422,33.0,Fast Charging,6.7,1290,2796,120.0,Dynamic Island,3.78,1,3,48,12
+poco,poco x5 5g,13999.0,81.0,128,6,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,48,13
+realme,realme narzo n53,7999.0,70.0,64,4,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.74,720,1600,90.0,Punch Hole,1.8,1,2,50,8
+google,google pixel 7a,35999.0,86.0,128,8,Octa Core,Tensor G2,4385,18.0,Fast Charging,6.1,1080,2400,90.0,Punch Hole,2.85,1,2,64,13
+oneplus,oneplus 10r 5g,25199.0,84.0,128,8,Octa Core,Dimensity 8100 Max,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+iqoo,iqoo neo 7 pro,32999.0,83.0,128,8,Octa Core,Snapdragon 8+ Gen1,5000,120.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.2,1,3,50,16
+realme,realme 11,16999.0,83.0,128,8,Octa Core,Dimensity 6100 Plus,5000,67.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,108,16
+xiaomi,xiaomi redmi 11 prime 5g (6gb ram + 128gb),7199.0,77.0,128,6,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.2,1,2,50,5
+motorola,motorola moto e13 (8gb ram + 128gb),7499.0,73.0,128,8,Octa Core,Tiger T606,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+samsung,samsung galaxy f04,6499.0,68.0,64,4,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+itel,itel p55 5g (6gb ram + 128gb),9999.0,75.0,128,6,Octa Core,Dimensity 6080,5000,18.0,Fast Charging,6.6,1600,720,90.0,Water Drop Notch,2.4,1,2,50,8
+xiaomi,xiaomi redmi note 12 pro (8gb ram + 256gb),21899.0,82.0,256,8,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,50,16
+honor,honor 90 5g,29490.0,89.0,256,8,Octa Core,Snapdragon 7 Gen 1 Accelerated Edition,5000,66.0,Fast Charging,6.7,1200,2664,120.0,Punch Hole,2.36,1,3,200,50
+motorola,motorola moto g14,8499.0,69.0,128,4,Octa Core,Tiger  T616,5000,20.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.0,1,2,50,8
+poco,poco x5 5g (8gb ram + 256gb),14999.0,84.0,256,8,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,48,13
+lava,lava agni 2 5g,18999.0,82.0,256,8,Octa Core,Dimensity 7050,4700,66.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.6,1,4,50,16
+apple,apple iphone 15,79900.0,83.0,128,6,Hexa Core,Bionic  A16,3349,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,2,48,12
+poco,poco c55,6799.0,71.0,64,4,Octa Core,Helio  G85,5000,10.0,Fast Charging,6.71,720,1650,120.0,Punch Hole,2.0,1,2,50,5
+realme,realme c55 (8gb ram + 128gb),12199.0,79.0,128,8,Octa Core,Helio G88,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.0,1,2,64,8
+nokia,nokia g42 5g,11999.0,76.0,128,6,Octa Core,Snapdragon  480+,5000,20.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,3,50,8
+poco,poco x5 pro (8gb ram + 256gb),19499.0,84.0,256,8,Octa Core,Snapdragon 778G,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.4,1,3,108,16
+oppo,oppo a78,16499.0,79.0,128,8,Octa Core,Dimensity 700 5G,5000,33.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,2,50,8
+oppo,oppo f23,21999.0,84.0,256,8,Octa Core,Snapdragon  695,5000,67.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,3,64,32
+apple,apple iphone 12,40999.0,74.0,64,4,Hexa Core,Bionic A14,5000,20.0,Fast Charging,6.1,0,0,120.0,Punch Hole,3.1,0,1,0,0
+oneplus,oneplus nord 3 5g (16gb ram + 256gb),35478.0,87.0,256,16,Octa Core,Dimensity 9000,5000,80.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.05,1,3,50,16
+realme,realme gt 2 pro 5g,35999.0,88.0,128,8,Octa Core,Snapdragon 8 Gen1,5000,65.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.0,1,3,50,32
+xiaomi,xiaomi redmi note 12 pro (8gb ram + 128gb),22990.0,82.0,128,8,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,50,16
+realme,realme 10 pro,11399.0,82.0,128,6,Octa Core,Snapdragon 695,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.2,1,2,108,16
+xiaomi,xiaomi redmi k50i (8gb ram + 256gb),14399.0,85.0,256,8,Octa Core,Dimensity  8100,5080,67.0,Fast Charging,6.6,1080,2460,144.0,Punch Hole,2.85,1,3,64,16
+samsung,samsung galaxy s23 5g,74999.0,88.0,128,8,Octa Core,Snapdragon 8 Gen 2,3900,25.0,Fast Charging,6.1,1080,2340,120.0,Punch Hole,3.36,1,3,50,12
+iqoo,iqoo z7 pro 5g (8gb ram + 256gb),24999.0,80.0,256,8,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,2,64,16
+oneplus,oneplus 11r (16gb ram + 256gb),44899.0,87.0,256,16,Octa Core,Snapdragon 8+ Gen1,5000,100.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.2,1,3,50,16
+realme,realme narzo 60 pro (12gb ram + 1tb),26999.0,85.0,1024,12,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.6,1,2,100,16
+realme,realme c53 (6gb ram + 128gb),10999.0,77.0,128,6,Octa Core,Tiger T612,5000,18.0,Fast Charging,6.74,1080,2400,90.0,Water Drop Notch,1.82,1,2,108,8
+poco,poco c51,5999.0,66.0,64,4,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+xiaomi,xiaomi 11t pro 5g (8gb ram + 256gb),19799.0,87.0,256,8,Octa Core,Snapdragon  888,5000,120.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.84,1,3,108,16
+iqoo,iqoo z6 lite (6gb ram + 128gb),12999.0,79.0,128,6,Octa Core,Snapdragon  4 Gen 1,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.0,1,2,50,8
+infinix,infinix hot 30 5g (8gb ram + 128gb),12499.0,82.0,128,8,Octa Core,Dimensity 6020,6000,18.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.2,1,2,50,8
+samsung,samsung galaxy m34 5g (8gb ram + 256gb),21048.0,85.0,256,8,Octa Core,Exynos 1280,6000,25.0,Fast Charging,6.5,1080,2340,120.0,Water Drop Notch,2.4,1,3,50,13
+vivo,vivo v29 pro (12gb ram + 256gb),42999.0,85.0,256,12,Octa Core,Dimensity  8200,4600,80.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,3.1,1,3,50,50
+nothing,nothing phone 2,39999.0,89.0,128,8,Octa Core,Snapdragon 8+ Gen1,4700,45.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,3.2,1,2,50,32
+xiaomi,xiaomi redmi a2 (4gb ram + 64gb),6279.0,66.0,64,4,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+samsung,samsung galaxy a34 5g (8gb ram + 256gb),27099.0,86.0,256,8,Octa Core,Dimensity 1080,5000,25.0,Fast Charging,6.6,1080,2340,120.0,Water Drop Notch,2.6,1,3,48,13
+apple,apple iphone 15 plus,89900.0,84.0,128,6,Hexa Core,Bionic  A16,4383,33.0,Fast Charging,6.7,1290,2796,120.0,Punch Hole,3.46,1,2,48,12
+tecno,tecno pova 5 pro,14999.0,83.0,128,8,Octa Core,Dimensity 6080,5000,68.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.4,1,2,50,16
+infinix,infinix zero 30 5g,23999.0,87.0,256,8,Octa Core,Dimensity 8020,5000,68.0,Fast Charging,6.78,1080,2400,144.0,Punch Hole,2.6,1,3,108,50
+xiaomi,xiaomi redmi note 12 (8gb ram + 256gb),18999.0,83.0,256,8,Octa Core,Snapdragon 4 Gen 1,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,48,13
+oppo,oppo reno 10 pro plus,54999.0,89.0,256,12,Octa Core,Snapdragon 8+ Gen1,4700,100.0,Fast Charging,6.74,1240,2772,120.0,Punch Hole,3.2,1,3,64,32
+xiaomi,xiaomi mi 11x,19999.0,80.0,128,6,Octa Core,Snapdragon 870,4520,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.2,1,3,48,20
+apple,apple iphone 11,36999.0,73.0,64,4,Hexa Core,A13 Bionic,3110,33.0,Fast Charging,6.1,828,1792,120.0,Punch Hole,2.65,1,2,12,12
+realme,realme narzo 60 5g (8gb ram +256gb),16999.0,82.0,256,8,Octa Core,Dimensity 6020,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.2,1,2,64,16
+samsung,samsung galaxy f14 5g,11490.0,68.0,128,4,Octa Core Processor,Exynos 1330,6000,25.0,Fast Charging,6.6,2408,1080,120.0,Punch Hole,2.3,1,2,50,13
+samsung,samsung galaxy s21 fe (snapdragon + 8gb ram + 128gb),32999.0,88.0,128,8,Octa Core,Snapdragon 888,4500,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.84,1,3,12,32
+vivo,vivo v27 pro,34999.0,84.0,128,8,Octa Core,Dimensity 8200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.1,1,3,50,50
+realme,realme gt 2 pro 5g (12gb ram + 256gb),32999.0,89.0,256,12,Octa Core,Snapdragon 8 Gen1,5000,65.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.0,1,3,50,32
+oppo,oppo a18,9969.0,64.0,64,4,Octa Core,Helio G85,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,8,5
+infinix,infinix hot 30i,8299.0,76.0,128,8,Octa Core,Helio G37,5000,10.0,Fast Charging,6.6,720,1612,90.0,Water Drop Notch,2.3,1,2,50,8
+vivo,vivo v29e (8gb ram + 256gb),27684.0,86.0,256,8,Octa Core,Snapdragon  695,5000,44.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.2,1,2,64,50
+samsung,samsung galaxy a23 5g,19300.0,79.0,128,6,Octa Core,Snapdragon 695,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.2,1,4,50,8
+samsung,samsung galaxy m34 5g (8gb ram + 128gb),18499.0,84.0,128,8,Octa Core,Exynos 1280,6000,25.0,Fast Charging,6.5,1080,2340,120.0,Water Drop Notch,2.4,1,3,50,13
+samsung,samsung galaxy a53 (8gb ram + 256gb),17996.0,89.0,256,8,Octa Core,Exynos 1280,5000,25.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.4,1,4,64,32
+infinix,infinix note 30 5g,13999.0,81.0,128,4,Octa Core,Dimensity 6080,5000,45.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.4,1,3,108,16
+vivo,vivo y56,18999.0,83.0,128,8,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.2,1,2,50,16
+apple,apple iphone 14 pro,119900.0,84.0,128,6,Hexa Core,Bionic  A16,3200,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,3,48,12
+samsung,samsung galaxy f34 5g (8gb ram + 128gb),18499.0,85.0,128,8,Octa Core,Exynos 1280,6000,25.0,Fast Charging,6.5,1080,2340,120.0,Water Drop Notch,2.4,1,3,50,13
+motorola,motorola moto e13 (4gb ram + 64gb),6499.0,67.0,64,4,Octa Core,Tiger T606,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+apple,apple iphone 15 pro,134900.0,87.0,128,8,Hexa Core,Bionic  A17 Pro,3274,33.0,Fast Charging,6.1,1179,2556,120.0,Dynamic Island,3.78,1,3,48,12
+xiaomi,xiaomi redmi note 11t 5g (6gb ram + 128gb),12999.0,81.0,128,6,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+honor,honor 90 5g (12gb ram +512gb),31999.0,89.0,512,12,Octa Core,Snapdragon 7 Gen 1 Accelerated Edition,5000,66.0,Fast Charging,6.7,1200,2664,120.0,Punch Hole,2.36,1,3,200,50
+poco,poco m6 pro 5g (4gb ram + 128gb),10999.0,75.0,128,4,Octa Core,Snapdragon 4 Gen2,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.2,1,2,50,8
+iqoo,iqoo neo 7 5g,27999.0,82.0,128,8,Octa Core,Dimensity 8200,5000,120.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.1,1,3,64,16
+oneplus,oneplus 11 (16gb ram + 256gb),58480.0,79.0,256,16,Octa Core,Snapdragon 8 Gen2,5000,100.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.2,1,3,50,16
+xiaomi,xiaomi redmi note 12 pro plus,27990.0,86.0,256,8,Octa Core,Dimensity 1080,4980,120.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,200,16
+xiaomi,xiaomi redmi 11 prime,5699.0,74.0,64,4,Octa Core,Helio G99,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,3,50,8
+samsung,samsung galaxy a14 5g (6gb ram + 128gb),16999.0,79.0,128,6,Octa Core,Exynos 1330,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,13
+realme,realme narzo 60 pro 5g,21249.0,82.0,128,8,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,2,100,16
+nothing,nothing phone 1,28499.0,85.0,128,8,Octa Core,Snapdragon 778G Plus,4500,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.5,1,2,50,16
+motorola,motorola edge 30 ultra,54999.0,79.0,128,8,Octa Core,Snapdragon 8+ Gen1,4610,125.0,Fast Charging,6.67,1080,2400,144.0,Punch Hole,3.2,1,3,200,60
+samsung,samsung galaxy a05s,14999.0,78.0,128,6,Octa Core,Snapdragon 680,5000,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,3,50,13
+xiaomi,xiaomi redmi note 12 4g,11998.0,79.0,64,6,Octa Core,Snapdragon 685,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.8,1,3,50,13
+vivo,vivo y16,6399.0,65.0,32,3,Octa Core,Helio P35,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+realme,realme narzo n53 (6gb ram + 128gb),9499.0,74.0,128,6,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.74,720,1600,90.0,Punch Hole,1.8,1,2,50,8
+poco,poco c55 (6gb ram + 128gb),7799.0,75.0,128,6,Octa Core,Helio  G85,5000,10.0,Fast Charging,6.71,720,1650,120.0,Punch Hole,2.0,1,2,50,5
+motorola,motorola moto g60,14999.0,84.0,128,6,Octa Core,Snapdragon  732G,6000,20.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.3,1,3,108,32
+samsung,samsung galaxy s21 ultra,65999.0,79.0,256,12,Octa Core,Exynos  2100,5000,25.0,Fast Charging,6.8,1440,3200,120.0,Punch Hole,2.9,1,4,108,40
+realme,realme 11 pro (8gb ram + 256gb),23499.0,84.0,256,8,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,2,100,16
+xiaomi,xiaomi redmi 12c (6gb ram + 128gb),8605.0,74.0,128,6,Octa Core,Helio  G85,5000,33.0,Fast Charging,6.71,720,1650,120.0,Punch Hole,2.0,1,2,50,5
+vivo,vivo y22,9279.0,72.0,64,4,Octa Core,Helio G70,5000,18.0,Fast Charging,6.55,720,1612,120.0,Punch Hole,2.0,1,2,50,8
+samsung,samsung galaxy m04,6499.0,66.0,64,4,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+vivo,vivo v25 pro 5g,26790.0,84.0,128,8,Octa Core,Dimensity 1300,4830,66.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,3.0,1,3,64,32
+google,google pixel 8 pro (12gb ram + 256 gb),113999.0,82.0,256,12,Nine Cores,Tensor G3,5050,30.0,Fast Charging,6.7,1344,2992,120.0,Punch Hole,3.0,1,3,50,10
+nothing,nothing phone 2 (12gb ram + 256gb),41999.0,89.0,256,12,Octa Core,Snapdragon 8+ Gen1,4700,45.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,3.2,1,2,50,32
+realme,realme c51,7999.0,69.0,64,4,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.74,720,1600,90.0,Water Drop Notch,1.8,1,2,50,5
+poco,poco f5 (12gb ram + 256gb),26999.0,85.0,256,12,Octa Core,Snapdragon 7+ Gen2,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.91,1,3,64,16
+google,google pixel 7 pro 5g,63999.0,89.0,128,12,Octa Core,Google  Tensor G2,5000,30.0,Fast Charging,6.7,1440,3120,120.0,Punch Hole,2.85,1,3,50,10
+samsung,samsung galaxy a73 5g,39990.0,89.0,128,8,Octa Core,Snapdragon 778G,5000,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,4,108,32
+iqoo,iqoo z7s (8gb ram + 128gb),17499.0,82.0,128,8,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2388,90.0,Water Drop Notch,2.2,1,2,64,16
+tecno,tecno camon 20 pro 5g,18877.0,85.0,128,8,Octa Core,Dimensity 8050,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.0,1,3,64,32
+realme,realme narzo n55,8999.0,73.0,64,4,Octa Core,Helio G88,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.0,1,2,64,8
+tecno,tecno spark 10 pro,10999.0,80.0,128,8,Octa Core,Helio  G88,5000,18.0,Fast Charging,6.8,1080,2460,90.0,Punch Hole,2.0,1,2,50,32
+oppo,oppo a17,8279.0,72.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.3,1,2,50,5
+xiaomi,xiaomi 12 pro 5g (12gb ram + 256gb),41999.0,89.0,256,12,Octa Core,Snapdragon 8 Gen1,4600,120.0,Fast Charging,6.73,1440,3200,120.0,Punch Hole,3.0,1,3,50,32
+iqoo,iqoo z7 5g,19499.0,82.0,128,6,Octa Core,Dimensity 920,4500,44.0,Fast Charging,6.38,1080,2408,90.0,Water Drop Notch,2.5,1,2,64,16
+samsung,samsung galaxy a54 5g (8gb ram + 256gb),37499.0,89.0,256,8,Octa Core,Exynos 1380,5000,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.4,1,3,50,32
+samsung,samsung galaxy s23 ultra (12gb ram + 512gb),112480.0,79.0,512,12,Octa Core,Snapdragon 8 Gen 2,5000,45.0,Fast Charging,6.8,1440,3088,120.0,Punch Hole,3.36,1,4,200,12
+xiaomi,xiaomi 13 pro 5g,74998.0,79.0,256,12,Octa Core,Snapdragon 8 Gen2,4820,120.0,Fast Charging,6.73,1440,3200,120.0,Punch Hole,3.2,1,3,50,32
+samsung,samsung galaxy m13 5g,12399.0,75.0,128,6,Octa Core,Dimensity 700,5000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.2,1,2,50,5
+samsung,samsung galaxy f23 5g (6gb ram + 128gb),15499.0,80.0,128,6,Octa Core,Snapdragon  750G,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.2,1,3,50,8
+vivo,vivo t2 5g (8gb ram + 128gb),19999.0,82.0,128,8,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2400,90.0,Water Drop Notch,2.2,1,2,64,16
+samsung,samsung galaxy z fold 5,154999.0,79.0,256,12,Octa Core,Snapdragon 8 Gen 2,4400,25.0,Fast Charging,7.6,1812,2176,120.0,Punch Hole,3.36,0,2,0,0
+lava,lava blaze pro 5g,12968.0,79.0,128,8,Octa Core,Dimensity 6020,5000,33.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.2,1,2,50,8
+apple,apple iphone 15 pro max (1tb),199900.0,89.0,1024,8,Hexa Core,Bionic  A17 Pro,4422,33.0,Fast Charging,6.7,1290,2796,120.0,Dynamic Island,3.78,1,3,48,12
+iqoo,iqoo neo 7 pro (12gb ram + 256gb),35999.0,84.0,256,12,Octa Core,Snapdragon 8+ Gen1,5000,120.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.2,1,3,50,16
+motorola,motorola moto g73,16999.0,84.0,128,8,Octa Core,Dimensity 930,5000,30.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.2,1,2,50,16
+google,google pixel 7 5g,42999.0,85.0,128,8,Octa Core,Google Tensor G2,4355,30.0,Fast Charging,6.3,1080,2400,90.0,Punch Hole,2.85,1,2,50,10
+oppo,oppo reno8 5g,26999.0,83.0,128,8,Octa Core,Dimensity 1300,4500,80.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,3.0,1,3,50,32
+xiaomi,xiaomi redmi note 11,6884.0,76.0,64,4,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,4,50,13
+vivo,vivo y17s,11499.0,70.0,64,4,Octa Core,Helio G85,5000,15.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,50,8
+realme,realme 10 pro plus,21999.0,82.0,128,6,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,108,16
+oppo,oppo f21s pro 4g,9213.0,82.0,128,8,Octa Core,Snapdragon  680,4500,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,3,64,32
+xiaomi,xiaomi redmi note 11s (6gb ram + 128gb),7439.0,82.0,128,6,Octa Core,Helio  G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,4,108,16
+realme,realme gt neo 3 5g,29999.0,83.0,128,8,Octa Core,Dimensity  8100,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+samsung,samsung galaxy m52 5g,29990.0,83.0,128,6,Octa Core,Snapdragon 778G,5000,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,3,64,32
+oneplus,oneplus 10 pro 5g,48999.0,89.0,128,8,Octa Core,Snapdragon  8 Gen1,5000,80.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.0,1,3,50,32
+samsung,samsung galaxy s23 fe 5g (8gb ram + 256gb),58999.0,87.0,256,8,Octa Core,Exynos 2200,4500,25.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.8,1,3,50,10
+oppo,oppo a78 4g,16499.0,81.0,128,8,Octa Core,Snapdragon 680,5000,67.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,2,50,8
+vivo,vivo v27 pro (12gb ram + 256gb),34399.0,86.0,256,12,Octa Core,Dimensity 8200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.1,1,3,50,50
+xiaomi,xiaomi redmi note 12 (6gb ram + 128gb),16930.0,80.0,128,6,Octa Core,Snapdragon 4 Gen 1,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,48,13
+lava,lava blaze 5g,9499.0,73.0,128,4,Octa Core,Dimensity 700 5G,5000,33.0,Fast Charging,6.5,1600,720,90.0,Water Drop Notch,2.2,1,3,50,8
+realme,realme 10,10869.0,74.0,64,4,Octa Core,Helio G99,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.2,1,2,50,16
+oppo,oppo a77s,6959.0,76.0,128,8,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.56,720,1600,90.0,Water Drop Notch,2.4,1,2,50,8
+vivo,vivo y35,10879.0,79.0,128,8,Octa Core,Snapdragon 680,5000,44.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,16
+samsung,samsung galaxy s22 plus 5g,59999.0,87.0,128,8,Octa Core,Snapdragon  8 Gen1,4500,45.0,Fast Charging,6.6,1080,2340,120.0,Punch Hole,3.0,1,3,50,10
+ikall,ikall z19 pro,7304.0,60.0,64,4,1.6 GHz Processor,Quad Core,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,1,13,8
+vivo,vivo x90 pro 5g,74998.0,79.0,256,12,Octa Core,Dimensity 9200,4870,120.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,3.05,1,3,50,32
+infinix,infinix hot 30 5g,11499.0,77.0,128,4,Octa Core,Dimensity 6020,6000,18.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.2,1,2,50,8
+samsung,samsung galaxy a34 5g (8gb ram + 128gb),27999.0,86.0,128,8,Octa Core,Dimensity 1080,5000,25.0,Fast Charging,6.6,1080,2340,120.0,Water Drop Notch,2.6,1,3,48,13
+realme,realme c55,9999.0,73.0,64,4,Octa Core,Helio G88,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.0,1,2,64,8
+apple,apple iphone 14 (256gb),66999.0,81.0,256,6,Hexa Core,Bionic A15,3279,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+samsung,samsung galaxy a53 5g (8gb ram + 128gb),28799.0,89.0,128,8,Octa Core,Exynos 1280,5000,25.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.4,1,4,64,32
+tecno,tecno pova 5 pro 5g (8gb ram + 256gb),15999.0,83.0,256,8,Octa Core,Dimensity 6080,5000,68.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.4,1,2,50,16
+xiaomi,xiaomi redmi 12 4g (6gb ram + 128gb),10499.0,77.0,128,6,Octa Core,Helio G88,5000,18.0,Fast Charging,6.79,1080,2460,90.0,Punch Hole,2.0,1,3,50,8
+apple,apple iphone 12 (128gb),45999.0,75.0,128,4,Hexa Core,Bionic A14,5000,20.0,Fast Charging,6.1,0,0,120.0,Punch Hole,3.1,0,1,0,0
+oppo,oppo f21 pro 5g,23980.0,82.0,128,8,Octa Core,Snapdragon 695,4500,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,3,64,16
+itel,itel p40 (4gb ram + 128gb),7099.0,61.0,128,4,Octa Core,Spreadtrum  SC9863A,6000,18.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,13,5
+infinix,infinix smart 7 (4gb ram + 128 gb),6699.0,65.0,128,4,Octa Core,Spreadtrum SC9863A1,6000,33.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,13,5
+oppo,oppo a58 4g,13999.0,77.0,128,6,Octa Core,Helio G85,5000,33.0,Fast Charging,6.72,1080,2400,120.0,Punch Hole,2.0,1,2,50,8
+poco,poco m5 (6gb ram + 128gb),8999.0,77.0,128,6,Octa Core,Helio G99,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,3,50,8
+google,google pixel 8 pro,106999.0,81.0,128,12,Nine Cores,Tensor G3,5050,30.0,Fast Charging,6.7,1344,2992,120.0,Punch Hole,3.0,1,3,50,10
+motorola,motorola edge 30 fusion 5g,34999.0,88.0,128,8,Octa Core,Snapdragon 888+,4400,68.0,Fast Charging,6.55,1080,2400,144.0,Punch Hole,2.9,1,3,50,32
+google,google pixel 6a,30999.0,71.0,128,6,Octa Core Processor,Google  Tensor,4410,33.0,Fast Charging,6.14,1080,2400,120.0,Punch Hole,2.3,1,2,12,8
+motorola,motorola moto e13,5999.0,64.0,64,2,Octa Core,Tiger T606,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+realme,realme gt neo 3 5g (12gb ram + 256gb),27733.0,84.0,256,12,Octa Core,Dimensity  8100,4500,150.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+nokia,nokia g42 5g (8gb ram + 256gb),16999.0,79.0,256,8,Octa Core,Snapdragon  480+,5000,20.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,3,50,8
+itel,itel s23,8489.0,75.0,128,8,1.6 GHz Processor,Octa Core,5000,10.0,Fast Charging,6.6,1600,720,90.0,Water Drop Notch,2.3,1,2,50,8
+tecno,tecno camon 19 pro 5g,13999.0,82.0,128,8,Octa Core,Dimensity 810 5G,5000,33.0,Fast Charging,6.8,1080,2460,120.0,Punch Hole,2.4,1,3,64,16
+poco,poco m5,8499.0,74.0,64,4,Octa Core,Helio G99,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,3,50,8
+nothing,nothing phone 2 (12gb ram + 512gb),44949.0,89.0,512,12,Octa Core,Snapdragon 8+ Gen1,4700,45.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,3.2,1,2,50,32
+itel,itel p55 5g,9989.0,72.0,64,4,Octa Core,Dimensity 6080,5000,18.0,Fast Charging,6.6,1600,720,90.0,Water Drop Notch,2.4,1,2,50,8
+samsung,samsung galaxy a14 5g (8gb ram + 128gb),18699.0,82.0,128,8,Octa Core,Exynos 1330,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,13
+infinix,infinix zero ultra,29999.0,88.0,256,8,Octa Core,Dimensity 920 5G,4500,180.0,Fast Charging,6.8,1080,2400,120.0,Punch Hole,2.5,1,3,200,32
+samsung,samsung galaxy f23 5g,14499.0,78.0,128,4,Octa Core,Snapdragon 750G,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.2,1,3,50,8
+vivo,vivo v25 5g,24185.0,83.0,128,8,Octa Core,Dimensity  900,4500,44.0,Fast Charging,6.44,1080,2408,90.0,Water Drop Notch,2.0,1,3,64,50
+xiaomi,xiaomi redmi note 11t 5g (8gb ram + 128gb),14999.0,83.0,128,8,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+iqoo,iqoo 9 pro 5g,42740.0,87.0,256,8,Octa Core,Snapdragon 8 Gen1,4700,120.0,Fast Charging,6.78,1440,3200,120.0,Punch Hole,3.0,1,3,50,16
+xiaomi,xiaomi redmi a2 (2gb ram + 64gb),5299.0,63.0,64,2,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+vivo,vivo y27 4g,13999.0,76.0,128,6,Octa Core,Helio G85,5000,44.0,Fast Charging,6.64,1080,2388,120.0,Punch Hole,2.0,1,2,50,8
+motorola,motorola razr 40,49999.0,88.0,128,8,Octa Core,Snapdragon 7 Gen1,4200,30.0,Fast Charging,6.9,1080,2640,144.0,Punch Hole,2.4,0,2,0,0
+vivo,vivo y36 4g,14999.0,80.0,128,8,Octa Core,Snapdragon 680,5000,44.0,Fast Charging,6.64,1080,2388,90.0,Water Drop Notch,2.4,1,2,50,16
+infinix,infinix zero 5g 2023,15999.0,84.0,128,8,Octa Core,Dimensity 920 5G,5000,33.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.5,1,3,50,16
+iqoo,iqoo 11 5g,51999.0,87.0,256,8,Octa Core,Snapdragon 8 Gen2,5000,120.0,Fast Charging,6.78,1440,3200,144.0,Punch Hole,3.2,1,3,50,16
+vivo,vivo t1 44w (6gb ram + 128gb),15980.0,79.0,128,6,Octa Core,Snapdragon 680,5000,44.0,Fast Charging,6.44,1080,2408,120.0,Punch Hole,2.4,1,3,50,16
+poco,poco x4 pro 5g,15400.0,80.0,64,6,Octa Core,Snapdragon 695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,64,16
+apple,apple iphone 15 pro max (512gb),179900.0,89.0,512,8,Hexa Core,Bionic  A17 Pro,4422,33.0,Fast Charging,6.7,1290,2796,120.0,Dynamic Island,3.78,1,3,48,12
+oppo,oppo a38,12999.0,72.0,128,4,Octa Core,Helio G85,5000,33.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.0,1,2,50,5
+xiaomi,xiaomi redmi 12c (4gb ram + 128gb),7815.0,72.0,128,4,Octa Core,Helio  G85,5000,33.0,Fast Charging,6.71,720,1650,120.0,Punch Hole,2.0,1,2,50,5
+nothing,nothing phone 1 (8gb ram + 256gb),29999.0,86.0,256,8,Octa Core,Snapdragon 778G Plus,4500,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.5,1,2,50,16
+xiaomi,xiaomi redmi 10 power,9899.0,77.0,128,8,Octa Core,Snapdragon 680,6000,18.0,Fast Charging,6.7,720,1650,120.0,Punch Hole,2.4,1,2,50,5
+xiaomi,xiaomi redmi note 11 (6gb ram + 128gb),13990.0,80.0,128,6,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,4,50,13
+samsung,samsung galaxy a23,19489.0,79.0,128,6,Octa Core,Snapdragon  680,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.4,1,4,50,8
+samsung,samsung galaxy a33 5g,24450.0,82.0,128,6,Octa Core,Exynos  1280,5000,25.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.4,1,4,48,13
+apple,apple iphone 15 (256gb),89900.0,84.0,256,6,Hexa Core,Bionic  A16,3349,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,2,48,12
+vivo,vivo y02t 4g,8999.0,64.0,64,4,Octa Core,Helio P35,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,1,8,5
+realme,realme narzo n55 (6gb ram + 128gb),10999.0,76.0,128,6,Octa Core,Helio G88,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.0,1,2,64,8
+samsung,samsung galaxy s23 plus,94999.0,89.0,256,8,Octa Core,Snapdragon 8 Gen 2,4700,45.0,Fast Charging,6.6,1080,2340,120.0,Punch Hole,3.36,1,3,50,12
+xiaomi,xiaomi mi 11 lite ne 5g (8gb ram + 128gb),20890.0,86.0,128,8,Octa Core,Snapdragon  778G,4250,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.4,1,3,64,20
+apple,apple iphone 13 (256gb),60999.0,79.0,256,4,Hexa Core,Bionic A15,3240,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+xiaomi,xiaomi mi 11x pro 5g (8gb ram + 256gb),19796.0,86.0,256,8,Octa Core,Snapdragon 888,4520,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.84,1,3,108,20
+vivo,vivo v27 (12gb ram + 256gb),35890.0,86.0,256,12,Octa Core,Dimensity 7200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.8,1,3,50,50
+xiaomi,xiaomi redmi note 12 pro plus (12gb ram + 256gb),30999.0,87.0,256,12,Octa Core,Dimensity 1080,4980,120.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,200,16
+google,google pixel 8,75999.0,77.0,128,8,Nine Core,Tensor G3,4575,30.0,Fast Charging,6.2,1080,2400,120.0,Punch Hole,3.0,1,2,50,10
+oneplus,oneplus 10t,39999.0,85.0,128,8,Octa Core,Snapdragon 8+ Gen1,4800,150.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,3.2,1,3,50,16
+oneplus,oneplus 10r 5g (12gb ram + 256gb),28799.0,85.0,256,12,Octa Core,Dimensity 8100 Max,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+vivo,vivo x80 pro 5g,59999.0,79.0,256,12,Octa Core,Snapdragon  8 Gen1,4700,80.0,Fast Charging,6.78,1440,3200,120.0,Punch Hole,3.0,1,4,50,32
+vivo,vivo v23 pro 5g,29385.0,85.0,128,8,Octa Core,Dimensity 1200,4300,44.0,Fast Charging,6.56,1080,2376,90.0,Small Notch,3.0,2,3,108,50
+vivo,vivo y21 2021,12158.0,69.0,64,4,Octa Core,Helio P35,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,8
+samsung,samsung galaxy z flip 3,48790.0,83.0,128,8,Octa Core,Snapdragon 888,3300,15.0,Fast Charging,6.7,1080,2640,120.0,Punch Hole,2.84,0,2,0,0
+realme,realme 11 pro (12gb ram + 256gb),27499.0,85.0,256,12,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,2,100,16
+oppo,oppo find n3 flip,94999.0,79.0,256,12,Octa Core,Dimensity 9200,4300,44.0,Fast Charging,6.8,1080,2520,120.0,Punch Hole,3.05,0,2,0,0
+realme,realme 10 (8gb ram + 128gb),13999.0,79.0,128,8,Octa Core,Helio G99,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.2,1,2,50,16
+apple,apple iphone 14 plus (256gb),85990.0,82.0,256,6,Hexa Core,Bionic A15,4325,33.0,Fast Charging,6.7,1284,2778,120.0,Punch Hole,3.22,1,2,12,12
+lava,lava o1,6999.0,63.0,64,4,Octa Core,Unisoc T606,5000,18.0,Fast Charging,6.56,1600,720,90.0,Water Drop Notch,2.0,1,2,13,5
+realme,realme 9i 5g (6gb ram + 128gb),10199.0,78.0,128,6,Octa Core,Dimensity 810 5G,5000,18.0,Fast Charging,6.6,1080,2408,90.0,Punch Hole,2.4,1,3,50,8
+vivo,vivo x90 5g,58999.0,89.0,256,8,Octa Core,Dimensity 9200,4810,120.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,3.05,1,3,50,32
+poco,poco m4 5g,10997.0,75.0,64,4,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,2,50,8
+xiaomi,xiaomi 11t pro 5g (12gb ram + 256gb),49990.0,88.0,256,12,Octa Core,Snapdragon  888,5000,120.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.84,1,3,108,16
+realme,realme 8i,6719.0,74.0,64,4,Octa Core,Helio G96,5000,18.0,Fast Charging,6.6,1080,2412,120.0,Punch Hole,2.05,1,3,50,16
+xiaomi,xiaomi mi 11x pro,24749.0,85.0,128,8,Octa Core,Snapdragon 888,4520,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.84,1,3,108,20
+samsung,samsung galaxy note 20 ultra 5g,77800.0,79.0,256,12,Octa Core,Exynos 990,4500,25.0,Fast Charging,6.9,1440,3088,120.0,Punch Hole,2.73,1,3,108,10
+apple,apple iphone 11 (128gb),41990.0,75.0,128,4,Hexa Core,A13 Bionic,3110,33.0,Fast Charging,6.1,828,1792,120.0,Punch Hole,2.65,1,2,12,12
+realme,realme narzo n53 (8gb ram + 128gb),10999.0,75.0,128,8,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.74,720,1600,90.0,Punch Hole,1.8,1,2,50,8
+realme,realme c53 (6gb ram + 64gb),10499.0,76.0,64,6,Octa Core,Tiger T612,5000,18.0,Fast Charging,6.74,1080,2400,90.0,Water Drop Notch,1.82,1,2,108,8
+lava,lava blaze 5g (6gb ram + 128gb),9999.0,75.0,128,6,Octa Core,Dimensity 700 5G,5000,33.0,Fast Charging,6.5,1600,720,90.0,Water Drop Notch,2.2,1,3,50,8
+vivo,vivo y22 (6gb ram + 128gb),12399.0,75.0,128,6,Octa Core,Helio G70,5000,18.0,Fast Charging,6.55,720,1612,120.0,Punch Hole,2.0,1,2,50,8
+apple,apple iphone 14 pro max (1tb),177999.0,87.0,1024,6,Hexa Core,Bionic  A16,4323,33.0,Fast Charging,6.7,1290,2796,120.0,Punch Hole,3.46,1,3,48,12
+tecno,tecno camon 19 neo,8999.0,77.0,128,6,Octa Core,Helio  G85,5000,18.0,Fast Charging,6.8,1080,2400,90.0,Punch Hole,2.0,1,3,48,32
+motorola,motorola moto g32,10999.0,75.0,64,4,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.4,1,3,50,16
+samsung,samsung galaxy f13,9199.0,74.0,64,4,Octa Core,Exynos 850,6000,15.0,Fast Charging,6.6,2408,1080,120.0,Punch Hole,2.0,1,3,50,8
+samsung,samsung galaxy a33 5g (8gb ram + 128gb),16076.0,85.0,128,8,Octa Core,Exynos  1280,5000,25.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.4,1,4,48,13
+samsung,samsung galaxy s22 ultra 5g (12gb ram + 512gb),92999.0,79.0,512,12,Octa Core,Snapdragon  8 Gen1,5000,45.0,Fast Charging,6.8,1440,3080,120.0,Punch Hole,3.0,1,4,108,40
+iqoo,iqoo z6 5g,14499.0,78.0,128,4,Octa Core,Snapdragon  695,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.2,1,3,50,16
+samsung,samsung galaxy a53 5g,27990.0,87.0,128,6,Octa Core,Exynos 1280,5000,25.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.4,1,4,64,32
+tecno,tecno spark 10 pro (8gb ram + 256 gb),14799.0,81.0,256,8,Octa Core,Helio  G88,5000,18.0,Fast Charging,6.8,1080,2460,90.0,Punch Hole,2.0,1,2,50,32
+itel,itel p40 plus,7999.0,63.0,128,4,Octa Core,Unisoc T606,7000,18.0,Fast Charging,6.8,720,1640,90.0,Punch Hole,2.0,1,2,13,8
+vivo,vivo y100a,19799.0,82.0,128,8,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2400,90.0,Punch Hole,2.2,1,3,64,16
+samsung,samsung galaxy m33 5g (8gb ram + 128gb),17999.0,84.0,128,8,Octa Core,Exynos  1280,6000,25.0,Fast Charging,6.6,1080,2400,120.0,Water Drop Notch,2.4,1,4,50,8
+samsung,samsung galaxy s22 5g (8gb ram + 256gb),58999.0,87.0,256,8,Octa Core,Snapdragon  8 Gen1,3700,25.0,Fast Charging,6.1,1080,2340,120.0,Punch Hole,3.0,1,3,50,10
+xiaomi,xiaomi redmi note 11 (6gb ram + 64gb),7394.0,79.0,64,6,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,4,50,13
+xiaomi,xiaomi mi 10t 5g,22999.0,80.0,128,6,Octa Core,Snapdragon 865,5000,33.0,Fast Charging,6.67,2400,1080,144.0,Punch Hole,2.84,1,3,64,20
+apple,apple iphone 15 pro (256gb),144900.0,88.0,256,8,Hexa Core,Bionic  A17 Pro,3274,33.0,Fast Charging,6.1,1179,2556,120.0,Dynamic Island,3.78,1,3,48,12
+poco,poco c51 (6gb ram + 128 gb),7499.0,70.0,128,6,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+tecno,tecno camon 20,14376.0,83.0,256,8,Octa Core,Helio G85,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,64,32
+realme,realme c55 (6gb ram + 64gb),10199.0,75.0,64,6,Octa Core,Helio G88,5000,33.0,Fast Charging,6.72,1080,2400,90.0,Punch Hole,2.0,1,2,64,8
+samsung,samsung galaxy m04 (4gb ram + 128gb),7499.0,68.0,128,4,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+motorola,motorola moto g13,9999.0,75.0,128,4,Octa Core,Helio G85,5000,10.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,2.0,1,3,50,8
+samsung,samsung galaxy a04e,8400.0,65.0,32,3,Octa Core,Helio P35,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+vivo,vivo y16 (4gb ram + 64gb),10223.0,68.0,64,4,Octa Core,Helio P35,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+apple,apple iphone 14 pro (256gb),122990.0,85.0,256,6,Hexa Core,Bionic  A16,3200,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,3,48,12
+realme,realme gt neo 3t,29999.0,79.0,128,6,Octa Core,Snapdragon 870,5000,80.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,3.2,1,3,64,16
+realme,realme 9 5g,13999.0,75.0,64,4,Octa Core,Dimensity  810 5G,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.4,1,3,48,16
+samsung,samsung galaxy m33 5g,16499.0,81.0,128,6,Octa Core,Exynos  1280,6000,25.0,Fast Charging,6.6,1080,2400,120.0,Water Drop Notch,2.4,1,4,50,8
+motorola,motorola edge 20 5g,24989.0,87.0,128,8,Octa Core,Snapdragon  778G,4000,30.0,Fast Charging,6.7,1080,2460,144.0,Punch Hole,2.4,1,3,108,32
+vivo,vivo y17s (4gb ram + 128 gb),12499.0,72.0,128,4,Octa Core,Helio G85,5000,15.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,50,8
+apple,apple iphone 15 plus (256gb),99900.0,85.0,256,6,Hexa Core,Bionic  A16,4383,33.0,Fast Charging,6.7,1290,2796,120.0,Punch Hole,3.46,1,2,48,12
+ikall,ikall s2,9489.0,68.0,128,6,1.6 GHz Processor,Quad Core,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,2.3,1,3,21,8
+lava,lava blaze 5g (8gb ram + 128gb),10999.0,77.0,128,8,Octa Core,Dimensity 700 5G,5000,33.0,Fast Charging,6.5,1600,720,90.0,Water Drop Notch,2.2,1,3,50,8
+tecno,tecno spark 10,9798.0,78.0,128,8,Octa Core,Helio G37,5000,18.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.3,1,2,50,8
+xiaomi,xiaomi redmi a2,6249.0,61.0,32,2,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+samsung,samsung galaxy z flip 5,99999.0,88.0,256,8,Octa Core,Snapdragon 8 Gen 2,3700,25.0,Fast Charging,6.7,1080,2640,120.0,Punch Hole,3.2,0,2,0,0
+tecno,tecno phantom x2,34999.0,85.0,256,8,Octa Core,Dimensity 9000,5160,45.0,Fast Charging,6.8,1080,2400,120.0,Punch Hole,3.05,1,3,64,32
+nothing,nothing phone 1 (12gb ram + 256gb),31999.0,87.0,256,12,Octa Core,Snapdragon 778G Plus,4500,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.5,1,2,50,16
+oppo,oppo a57 4g (4gb ram + 64 gb),10499.0,69.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.3,1,2,13,8
+infinix,infinix smart 7,6799.0,64.0,64,4,Octa Core,Spreadtrum SC9863A1,6000,33.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,13,5
+xiaomi,xiaomi redmi note 11 pro plus 5g (8gb ram + 256gb),23480.0,87.0,256,8,Octa Core,Snapdragon  695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+oneplus,oneplus nord ce 2 5g (8gb ram + 128gb),24999.0,85.0,128,8,Octa Core,Dimensity 900,4500,65.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.4,1,3,64,16
+vivo,vivo v23 pro 5g (12gb ram + 256gb),33888.0,87.0,256,12,Octa Core,Dimensity 1200,4300,44.0,Fast Charging,6.56,1080,2376,90.0,Small Notch,3.0,2,3,108,50
+xiaomi,xiaomi redmi note 11 pro plus 5g,17999.0,83.0,128,6,Octa Core,Snapdragon  695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+samsung,samsung galaxy s21 plus,47989.0,88.0,128,8,Octa Core,Exynos 2100,4800,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.9,1,3,64,10
+ikall,ikall s2 star,9499.0,67.0,128,6,1.6 GHz Processor,Quad Core,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,2.3,1,3,21,8
+tecno,tecno camon 20 pro 5g (8gb ram + 256gb),21729.0,86.0,256,8,Octa Core,Dimensity 8050,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.0,1,3,64,32
+xiaomi,xiaomi redmi note 12 4g (6gb ram + 128gb),13999.0,80.0,128,6,Octa Core,Snapdragon 685,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.8,1,3,50,13
+tecno,tecno phantom v fold,78499.0,79.0,256,12,Octa Core,Dimensity 9000 Plus,5000,45.0,Fast Charging,7.85,2000,2296,120.0,Punch Hole,3.2,0,2,0,0
+samsung,samsung galaxy s23 (8gb ram + 256gb),79999.0,88.0,256,8,Octa Core,Snapdragon 8 Gen 2,3900,25.0,Fast Charging,6.1,1080,2340,120.0,Punch Hole,3.36,1,3,50,12
+tecno,tecno camon 20 premier,29999.0,89.0,512,8,Octa Core,Dimensity 8050,5000,45.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.0,1,3,108,32
+iqoo,iqoo 11 (16gb ram + 256gb),54999.0,89.0,256,16,Octa Core,Snapdragon 8 Gen2,5000,120.0,Fast Charging,6.78,1440,3200,144.0,Punch Hole,3.2,1,3,50,16
+tecno,tecno spark 10c,9277.0,72.0,128,8,Octa Core,Unisoc T606,5000,18.0,Fast Charging,6.6,720,1612,90.0,Water Drop Notch,2.0,1,2,16,8
+oppo,oppo reno 8 pro 5g,37490.0,86.0,256,12,Octa Core,Dimensity 8100-Max,4500,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,32
+oneplus,oneplus 10 pro 5g (12gb ram + 256gb),55499.0,79.0,256,12,Octa Core,Snapdragon  8 Gen1,5000,80.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.0,1,3,50,32
+vivo,vivo v23 5g,28495.0,83.0,128,8,Octa Core,Dimensity  920 5G,4200,44.0,Fast Charging,6.44,1080,2400,90.0,Small Notch,2.5,2,3,64,50
+realme,realme narzo 50 pro 5g,17999.0,78.0,128,6,Octa Core,Dimensity  920 5G,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.5,1,3,48,16
+realme,realme gt 2 5g,31990.0,84.0,128,8,Octa Core,Snapdragon  888,5000,65.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,2.84,1,3,50,16
+realme,realme gt 5g,25999.0,85.0,128,8,Octa Core,Snapdragon  888,4500,65.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.84,1,3,64,16
+samsung,samsung galaxy note 10 plus,52990.0,89.0,256,12,Octa Core,Exynos 9825,4300,45.0,Fast Charging,6.8,1440,3040,120.0,Punch Hole,2.73,1,4,12,10
+xiaomi,xiaomi poco f1 (6gb ram + 128gb),11200.0,78.0,128,6,Octa Core,Snapdragon 845,4000,33.0,Fast Charging,6.18,1080,2246,120.0,Punch Hole,2.8,1,2,12,20
+realme,realme c51 (4gb ram + 128 gb),9473.0,70.0,128,4,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.74,720,1600,90.0,Water Drop Notch,1.8,1,2,50,5
+xiaomi,xiaomi redmi note 12 pro (12gb ram + 256gb),23999.0,83.0,256,12,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.6,1,3,50,16
+realme,realme narzo 60 pro (12gb ram + 256gb),24990.0,83.0,256,12,Octa Core,Dimensity 7050,5000,67.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.6,1,2,100,16
+tecno,tecno spark 10 5g (8gb ram + 128gb),13169.0,79.0,128,8,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,2,50,8
+tecno,tecno pova 5 4g,11999.0,79.0,128,8,Octa Core,Helio G99,6000,45.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.2,1,2,50,8
+iqoo,iqoo neo 7 (12gb ram + 256gb),31999.0,84.0,256,12,Octa Core,Dimensity 8200,5000,120.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.1,1,3,64,16
+samsung,samsung galaxy a23 5g (8gb ram + 128gb),21090.0,81.0,128,8,Octa Core,Snapdragon 695,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.2,1,4,50,8
+realme,realme 10 pro plus (8gb ram + 128gb),25999.0,84.0,128,8,Octa Core,Dimensity 1080,5000,67.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.6,1,3,108,16
+oneplus,oneplus nord 2t (12gb ram + 256gb),33999.0,85.0,256,12,Octa Core,Dimensity  1300,4500,80.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,3.0,1,3,50,32
+motorola,motorola edge 30 5g (8gb ram + 128gb),23999.0,85.0,128,8,Octa Core,Snapdragon 778G+,4020,33.0,Fast Charging,6.5,1080,2400,144.0,Punch Hole,2.5,1,3,50,32
+motorola,motorola moto g82 5g,19999.0,83.0,128,6,Octa Core,Snapdragon 695,5000,30.0,Fast Charging,6.6,1080,2400,120.0,Punch Hole,2.2,1,3,50,16
+samsung,samsung galaxy a23 (8gb ram + 128gb),13299.0,82.0,128,8,Octa Core,Snapdragon  680,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.4,1,4,50,8
+samsung,samsung galaxy a04s,9999.0,70.0,64,4,Octa Core,Exynos 850,5000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,3,50,5
+vivo,vivo x80 5g,39999.0,86.0,128,8,Octa Core,Dimensity  9000,4500,80.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.05,1,3,50,32
+apple,apple iphone se 3 2022,33999.0,79.0,64,4,Hexa Core,Bionic  A15,5000,20.0,Fast Charging,4.7,0,0,120.0,Punch Hole,3.22,0,1,0,0
+motorola,motorola edge plus,49999.0,89.0,256,12,Octa Core,Snapdragon  865,5000,18.0,Fast Charging,6.7,1080,2340,90.0,Punch Hole,2.84,1,3,108,25
+samsung,samsung galaxy a72,25980.0,88.0,128,8,Octa Core,Snapdragon  720G,5000,25.0,Fast Charging,6.7,1080,2400,90.0,Punch Hole,2.3,1,4,64,32
+samsung,samsung galaxy s10 plus,36699.0,81.0,128,8,Octa Core,Exynos 9820,4100,15.0,Fast Charging,6.4,1440,3040,120.0,Punch Hole,2.7,2,3,16,10
+oppo,oppo a18 (4gb ram + 128gb),11499.0,65.0,128,4,Octa Core,Helio G85,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,8,5
+vivo,vivo y56 5g (4gb ram + 128gb),16989.0,78.0,128,4,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.2,1,2,50,16
+ikall,ikall s1 plus,9479.0,66.0,128,6,Quad Core,unisoc,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,1.6,1,3,13,8
+tecno,tecno phantom v flip,54999.0,88.0,256,8,Octa Core,Dimensity 8050,4000,45.0,Fast Charging,6.9,1080,2640,144.0,Punch Hole,3.0,0,2,0,0
+motorola,motorola razr 40 ultra,79999.0,89.0,256,8,Octa Core,Snapdragon  8+ Gen1,3800,30.0,Fast Charging,6.9,1080,2640,165.0,Punch Hole,3.2,0,2,0,0
+vivo,vivo y100a (8gb ram + 256gb),21599.0,83.0,256,8,Octa Core,Snapdragon 695,4500,44.0,Fast Charging,6.38,1080,2400,90.0,Punch Hole,2.2,1,3,64,16
+xiaomi,xiaomi redmi a2 plus,7499.0,66.0,64,4,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+iqoo,iqoo z6 lite 5g,13690.0,75.0,64,4,Octa Core,Snapdragon  4 Gen 1,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.0,1,2,50,8
+realme,realme 9i 5g,14889.0,75.0,64,4,Octa Core,Dimensity 810 5G,5000,18.0,Fast Charging,6.6,1080,2408,90.0,Punch Hole,2.4,1,3,50,8
+samsung,samsung galaxy m13 5g (4gb ram + 64gb),11077.0,71.0,64,4,Octa Core,Dimensity 700,5000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.2,1,2,50,5
+iqoo,iqoo z6 pro 5g,22320.0,78.0,128,6,Octa Core,Snapdragon  778G,4700,66.0,Fast Charging,6.44,1080,2404,90.0,Water Drop Notch,2.4,1,3,64,16
+realme,realme 9 5g se (8gb ram + 128gb),18799.0,82.0,128,8,Octa Core,Snapdragon  778G,5000,30.0,Fast Charging,6.6,1080,2412,144.0,Punch Hole,2.4,1,3,48,16
+poco,poco f4 5g,27999.0,82.0,128,6,Octa Core,Snapdragon  870,4500,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.2,1,3,64,20
+samsung,samsung galaxy a13,12950.0,75.0,64,4,2 GHz Processor,Octa Core,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.3,1,4,50,8
+samsung,samsung galaxy z fold 4,118999.0,79.0,256,12,Octa Core,Snapdragon  8+ Gen1,4400,25.0,Fast Charging,7.6,1812,2176,120.0,Punch Hole,3.2,0,2,0,0
+poco,poco m4 pro 5g,13999.0,76.0,64,4,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+vivo,vivo v21 5g,21363.0,85.0,128,8,Octa Core,Dimensity 800U,4000,33.0,Fast Charging,6.44,1080,2400,90.0,Water Drop Notch,2.4,1,3,64,44
+xiaomi,xiaomi redmi note 10s,14999.0,78.0,64,6,Octa Core,Helio G95,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.05,1,4,64,13
+oneplus,oneplus 9 pro,64900.0,88.0,128,8,Octa Core,Snapdragon 888,4500,65.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,2.84,1,4,48,16
+samsung,samsung galaxy s21,69999.0,88.0,128,8,Octa Core,Exynos  2100,4000,25.0,Fast Charging,6.2,1080,2400,120.0,Punch Hole,2.9,1,3,64,10
+samsung,samsung galaxy s20,34999.0,87.0,128,8,Octa Core,Exynos  990,4000,25.0,Fast Charging,6.2,1440,3200,120.0,Punch Hole,2.73,1,3,64,10
+itel,itel a60s (4gb ram + 128 gb),7099.0,79.0,128,4,Octa Core Processor,Unisoc  SC9863A1,5000,10.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,2.3,1,2,8,5
+oneplus,oneplus nord n20 se (4gb ram + 128gb),15390.0,77.0,128,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.3,1,2,50,8
+vivo,vivo y16 (4gb ram + 128gb),11277.0,69.0,128,4,Octa Core,Helio P35,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+samsung,samsung galaxy a14 4g,12999.0,74.0,64,4,Octa Core,Exynos  850,5000,15.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.0,1,3,50,13
+oppo,oppo find n2 flip,89999.0,89.0,256,8,Octa Core,Dimensity 9000 Plus,4300,44.0,Fast Charging,6.8,1080,2520,120.0,Punch Hole,3.2,0,2,0,0
+tecno,tecno camon 19 pro mondrian edition,13939.0,84.0,128,8,Octa Core,Helio G96,5000,33.0,Fast Charging,6.8,1080,2460,120.0,Punch Hole,2.05,1,3,64,32
+oppo,oppo a17k,8999.0,62.0,64,3,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.3,1,1,8,5
+poco,poco x4 pro 5g (8gb ram + 128gb),16999.0,84.0,128,8,Octa Core,Snapdragon 695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,64,16
+realme,realme gt neo 3 5g (8gb ram + 256gb),26999.0,83.0,256,8,Octa Core,Dimensity  8100,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+samsung,samsung galaxy m21 2021,10990.0,76.0,64,4,Octa Core,Exynos 9611,6000,15.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.3,1,3,48,20
+xiaomi,xiaomi mi 11i 5g,20999.0,81.0,128,6,Octa Core,Dimensity  920 5G,5160,67.0,Fast Charging,6.67,2400,1080,120.0,Punch Hole,2.5,1,3,108,16
+xiaomi,xiaomi redmi note 10 pro max (6gb ram + 128gb),18820.0,82.0,128,6,Octa Core,Snapdragon  732G,5020,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,108,16
+poco,poco x3 pro,18499.0,82.0,128,6,Octa Core,Snapdragon 860,5160,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.96,1,4,48,20
+oneplus,oneplus 9,33899.0,86.0,128,8,Octa Core,Snapdragon 888,4500,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.84,1,3,50,16
+samsung,samsung galaxy s20 fe,26299.0,86.0,128,8,Octa Core,Exynos 990,4500,25.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.73,1,3,12,32
+samsung,samsung galaxy a32,21999.0,80.0,128,6,Octa Core,Helio G80,5000,15.0,Fast Charging,6.4,1080,2400,90.0,Water Drop Notch,2.0,1,4,64,20
+lava,lava blaze 2 pro,8799.0,75.0,128,8,Octa Core,Tiger   T616,5000,18.0,Fast Charging,6.5,1600,720,90.0,Water Drop Notch,2.0,1,3,50,8
+itel,itel a60s,5999.0,79.0,64,4,Octa Core Processor,Unisoc  SC9863A1,5000,10.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,2.3,1,2,8,5
+infinix,infinix hot 30i (4gb ram+ 64gb),7499.0,71.0,64,4,Octa Core,Helio G37,5000,10.0,Fast Charging,6.6,720,1612,90.0,Water Drop Notch,2.3,1,2,50,8
+lava,lava blaze 2 4g,8438.0,70.0,128,6,Octa Core,Tiger  T616,5000,18.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,2,13,8
+itel,itel p40,6680.0,61.0,64,4,Octa Core,Spreadtrum  SC9863A,6000,18.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,13,5
+vivo,vivo v27 pro (8gb ram + 256gb),35990.0,85.0,256,8,Octa Core,Dimensity 8200,4600,66.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.1,1,3,50,50
+infinix,infinix zero 5g 2023 turbo,17999.0,85.0,256,8,Octa Core,Dimensity 1080,5000,33.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.6,1,3,50,16
+tecno,tecno pop 7 pro,6174.0,61.0,64,2,Quad Core,Helio A22,5000,10.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,12,5
+vivo,vivo y02,7137.0,79.0,32,3,Octa Core Processor,Helio,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,1,8,5
+infinix,infinix note 12i (2022),8999.0,73.0,64,4,Octa Core,Helio G85,5000,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.0,1,3,50,8
+motorola,motorola moto g62 (8gb ram + 128gb),16999.0,83.0,128,8,Octa Core,Snapdragon  695,5000,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.2,1,3,50,16
+realme,realme c33,8490.0,64.0,32,3,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.8,1,2,50,5
+motorola,motorola moto g42,9999.0,78.0,64,4,Octa Core,Snapdragon 680,5000,20.0,Fast Charging,6.47,1080,2400,120.0,Punch Hole,2.4,1,3,50,16
+samsung,samsung galaxy a04,9990.0,71.0,64,4,Octa Core,Helio P35,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,50,5
+vivo,vivo t1 pro 5g (8gb ram + 128gb),24999.0,84.0,128,8,Octa Core,Snapdragon 778G,4700,66.0,Fast Charging,6.44,1080,2404,90.0,Water Drop Notch,2.4,1,3,64,16
+vivo,vivo t1 44w,14490.0,77.0,128,4,Octa Core,Snapdragon 680,5000,44.0,Fast Charging,6.44,1080,2408,120.0,Punch Hole,2.4,1,3,50,16
+oppo,oppo reno7 5g,27200.0,85.0,256,8,Octa Core,Dimensity 900,4500,65.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.0,1,3,64,32
+oppo,oppo reno7 pro 5g,35890.0,87.0,256,12,Octa Core,Dimensity  1200 Max,4500,65.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,3.0,1,3,50,32
+apple,apple iphone 13 (512gb),69499.0,80.0,512,4,Hexa Core,Bionic A15,3240,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+realme,realme gt master edition 5g (8gb ram + 256gb),25999.0,85.0,256,8,Octa Core,Snapdragon  778G,4300,65.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.4,1,3,64,32
+xiaomi,xiaomi mi 11 lite ne 5g,20499.0,83.0,128,6,Octa Core,Snapdragon  778G,4250,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.4,1,3,64,20
+oppo,oppo reno 6 pro 5g,31999.0,87.0,256,12,Octa Core,Dimensity 1200,4500,65.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,3.0,1,4,64,32
+iqoo,iqoo 7 legend,39990.0,84.0,128,8,Octa Core,Snapdragon  888,4000,66.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,2.84,1,3,48,16
+iqoo,iqoo 7,27999.0,83.0,128,8,Octa Core,Snapdragon 870,4400,66.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,3.2,1,3,48,16
+poco,poco m2 pro (6gb ram + 64gb),10480.0,78.0,64,6,Octa Core,Snapdragon 720G,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+apple,apple iphone 11 pro max,95699.0,77.0,64,4,Hexa Core,A13 Bionic,3500,18.0,Fast Charging,6.5,1242,2688,120.0,Punch Hole,2.65,1,3,12,12
+xiaomi,xiaomi redmi note 7 pro,9549.0,70.0,64,4,Octa Core,Qualcomm Snapdragon 675,4000,33.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.0,1,2,48,13
+google,google pixel 3 xl,22999.0,70.0,64,4,Octa Core,Snapdragon 845,3430,33.0,Fast Charging,6.3,1440,2960,120.0,Punch Hole,2.8,2,1,12,8
+oneplus,oneplus 11 5g marble odyssey,64999.0,79.0,256,16,Octa Core,Snapdragon 8 Gen2,5000,100.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,3.2,1,3,50,16
+infinix,infinix smart 7 hd,5999.0,61.0,64,2,Octa Core,Spreadtrum SC9863A1,5000,10.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,8,5
+tecno,tecno phantom x2 pro,44999.0,89.0,256,12,Octa Core,Dimensity 9000,5160,45.0,Fast Charging,6.8,1080,2400,120.0,Punch Hole,3.05,1,3,50,32
+tecno,tecno pova 4,9999.0,73.0,128,8,Octa Core,Helio G99,6000,18.0,Fast Charging,6.82,720,1600,90.0,Water Drop Notch,2.2,1,2,50,8
+tecno,tecno pova neo 5g,9999.0,71.0,128,4,Octa Core,Dimensity 810 5G,6000,18.0,Fast Charging,6.8,1080,2400,120.0,Punch Hole,2.4,1,2,50,8
+realme,realme c30s,6449.0,79.0,32,2,Octa Core,Unisoc SC9863A,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+samsung,samsung galaxy m13,11199.0,75.0,128,6,Octa Core,Exynos  850,6000,15.0,Fast Charging,6.6,1080,2400,120.0,Punch Hole,2.0,1,3,50,8
+vivo,vivo y75 4g,16670.0,82.0,128,8,Octa Core,Helio G96,4050,44.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.05,1,3,50,44
+poco,poco m4 5g (6gb ram + 128gb),12999.0,79.0,128,6,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.58,1080,2400,90.0,Water Drop Notch,2.2,1,2,50,8
+realme,realme 9 5g se,19499.0,80.0,128,6,Octa Core,Snapdragon  778G,5000,30.0,Fast Charging,6.6,1080,2412,144.0,Punch Hole,2.4,1,3,48,16
+realme,realme narzo 50 (6gb ram + 128gb),11999.0,77.0,128,6,Octa Core,Helio G96,5000,33.0,Fast Charging,6.6,1080,2412,120.0,Punch Hole,2.0,1,3,50,16
+realme,realme c35,11700.0,71.0,64,4,Octa Core,Tiger  T616,5000,18.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.0,1,3,50,8
+xiaomi,xiaomi 11i hypercharge 5g (8gb ram + 128gb),21899.0,86.0,128,8,Octa Core,Dimensity  920 5G,4500,120.0,Fast Charging,6.67,2400,1080,120.0,Punch Hole,2.5,1,3,108,16
+vivo,vivo v23e 5g,20999.0,84.0,128,8,Octa Core,Dimensity  810 5G,4050,44.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.4,1,3,50,44
+samsung,samsung galaxy z flip 4 5g,79999.0,88.0,128,8,Octa Core,Snapdragon  8+ Gen1,3700,25.0,Fast Charging,6.7,1080,2640,120.0,Punch Hole,3.2,0,2,0,0
+apple,apple iphone 13 pro max (1tb),179900.0,86.0,1024,6,Hexa Core,Bionic A15,4352,33.0,Fast Charging,6.7,1284,2778,120.0,Small Notch,3.22,1,3,12,12
+iqoo,iqoo z3 5g (8gb ram + 128gb),20990.0,84.0,128,8,Octa Core,Snapdragon 768G,4400,55.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.8,1,3,64,16
+xiaomi,xiaomi redmi 10,9690.0,71.0,64,4,Octa Core,Snapdragon 680,6000,18.0,Fast Charging,6.7,720,1600,120.0,Punch Hole,2.4,1,2,50,5
+poco,poco x3,13999.0,80.0,64,6,Octa Core,Snapdragon  732G,6000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,64,20
+samsung,samsung galaxy s20 plus,39890.0,88.0,128,8,Octa Core,Exynos 990,4500,25.0,Fast Charging,6.7,1440,3200,120.0,Punch Hole,2.73,1,4,64,10
+samsung,samsung galaxy a52,24490.0,83.0,128,6,Octa Core,Snapdragon  720G,4500,25.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.3,1,4,64,32
+samsung,samsung galaxy a51,18999.0,82.0,128,6,Octa Core,Exynos  9611,4000,15.0,Fast Charging,6.5,1080,2340,120.0,Punch Hole,2.3,1,4,48,32
+samsung,samsung galaxy a71,18999.0,86.0,128,8,Octa Core,Snapdragon 730,4500,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.2,1,4,64,32
+samsung,samsung galaxy z fold 5 (12gb ram + 1tb),184999.0,79.0,1024,12,Octa Core,Snapdragon 8 Gen 2,4400,25.0,Fast Charging,7.6,1812,2176,120.0,Punch Hole,3.36,0,2,0,0
+vivo,vivo x90 (12gb ram + 256gb),63999.0,89.0,256,12,Octa Core,Dimensity 9200,4810,120.0,Fast Charging,6.78,1260,2800,120.0,Punch Hole,3.05,1,3,50,32
+vivo,vivo y22 (4gb ram + 128gb),13140.0,73.0,128,4,Octa Core,Helio G70,5000,18.0,Fast Charging,6.55,720,1612,120.0,Punch Hole,2.0,1,2,50,8
+realme,realme c33 (4gb ram + 64gb),11999.0,67.0,64,4,Octa Core,Unisoc T612,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.8,1,2,50,5
+poco,poco c50,5988.0,79.0,32,2,Quad Core,Helio A22,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,2,8,5
+motorola,motorola moto g72 4g,17990.0,82.0,128,6,Octa Core,Helio  G99,5000,33.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+vivo,vivo v25 pro (12gb ram + 256gb),32485.0,86.0,256,12,Octa Core,Dimensity 1300,4830,66.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,3.0,1,3,64,32
+tecno,tecno spark 9 (4gb ram + 64gb),6999.0,65.0,64,4,Octa Core,Helio G37,5000,33.0,Fast Charging,6.6,720,1600,90.0,Water Drop Notch,2.3,1,2,13,8
+samsung,samsung galaxy m13 (4gb ram + 64gb),9199.0,71.0,64,4,Octa Core,Exynos  850,6000,15.0,Fast Charging,6.6,1080,2400,120.0,Punch Hole,2.0,1,3,50,8
+infinix,infinix note 12 pro 5g,18999.0,84.0,128,8,Octa Core,Dimensity 810 5G,5000,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,3,108,16
+samsung,samsung galaxy f13 (4gb ram + 128gb),10199.0,75.0,128,4,Octa Core,Exynos 850,6000,15.0,Fast Charging,6.6,2408,1080,120.0,Punch Hole,2.0,1,3,50,8
+oneplus,oneplus nord n20 se,14000.0,72.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.3,1,2,50,8
+motorola,motorola moto g82 (8gb ram + 128gb),21899.0,86.0,128,8,Octa Core,Snapdragon 695,5000,30.0,Fast Charging,6.6,1080,2400,120.0,Punch Hole,2.2,1,3,50,16
+oppo,oppo f21 pro 4g,20999.0,82.0,128,8,Octa Core,Snapdragon  680,4500,33.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.4,1,3,64,32
+motorola,motorola moto g52,17999.0,75.0,64,4,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.6,2460,1080,90.0,Punch Hole,2.4,1,3,50,16
+poco,poco x4 pro 5g (6gb ram + 128gb),16790.0,82.0,128,6,Octa Core,Snapdragon 695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,64,16
+motorola,motorola moto e32,7999.0,71.0,64,4,Octa Core,Helio G37,5000,10.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,2.3,1,2,50,8
+iqoo,iqoo 9 pro 5g (12gb ram + 256gb),44990.0,88.0,256,12,Octa Core,Snapdragon 8 Gen1,4700,120.0,Fast Charging,6.78,1440,3200,120.0,Punch Hole,3.0,1,3,50,16
+motorola,motorola edge 30 5g,24490.0,83.0,128,6,Octa Core,Snapdragon 778G+,4020,33.0,Fast Charging,6.5,1080,2400,144.0,Punch Hole,2.5,1,3,50,32
+motorola,motorola moto g22,9999.0,75.0,64,4,Octa Core,Helio  G37,5000,20.0,Fast Charging,6.53,720,1600,90.0,Punch Hole,2.3,1,4,50,16
+xiaomi,xiaomi redmi note 11s,13298.0,80.0,64,6,Octa Core,Helio  G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,4,108,16
+xiaomi,xiaomi redmi note 10s (8gb ram + 128gb),13499.0,82.0,128,8,Octa Core,Helio G95,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.05,1,4,64,13
+xiaomi,xiaomi redmi note 11t 5g,15640.0,79.0,64,6,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+tecno,tecno pova 2,12499.0,74.0,64,4,Octa Core,Helio G85,7000,18.0,Fast Charging,6.95,1080,2460,120.0,Punch Hole,2.0,1,4,48,8
+nokia,nokia g20,7799.0,73.0,64,4,Octa Core,Helio G35,5050,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.3,1,4,48,8
+iqoo,iqoo z3,19990.0,81.0,128,6,Octa Core,Snapdragon 768G,4400,55.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.8,1,3,64,16
+oppo,oppo a74 5g,17990.0,77.0,128,6,Octa Core,Snapdragon  480,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.0,1,3,48,8
+xiaomi,xiaomi redmi note 10 pro (6gb ram + 128gb),19899.0,81.0,128,6,Octa Core,Snapdragon 732G,5020,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,64,16
+vivo,vivo x60,35999.0,84.0,128,8,Octa Core,Snapdragon  870,4300,33.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,3.2,1,3,48,32
+vivo,vivo v20 pro,24999.0,84.0,128,8,Octa Core,Snapdragon 765G,4000,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.4,2,3,64,44
+xiaomi,xiaomi mi 10i,19960.0,84.0,128,6,Octa Core,Snapdragon  750G,4820,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,4,108,16
+xiaomi,xiaomi redmi 9a,6349.0,61.0,32,2,Octa Core,Helio G25,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+samsung,samsung galaxy z flip,40999.0,81.0,256,8,Octa Core,Snapdragon 855+,3300,15.0,Fast Charging,6.7,1080,2636,120.0,Punch Hole,2.96,0,2,0,0
+xiaomi,xiaomi redmi note 9,11990.0,75.0,64,4,Octa Core,Helio G85,5020,22.5,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,48,13
+xiaomi,xiaomi poco f1,10750.0,77.0,64,6,Octa Core,Snapdragon 845,4000,33.0,Fast Charging,6.18,1080,2246,120.0,Punch Hole,2.8,1,2,12,20
+google,google pixel 3,21899.0,70.0,64,4,Octa Core,Snapdragon 845,2915,33.0,Fast Charging,5.5,1080,2160,120.0,Punch Hole,2.8,2,1,12,8
+ikall,ikall s2 pro,9489.0,63.0,128,6, Fast Charging,Quad Core Processor,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,2.3,1,3,21,8
+nokia,nokia c32 (4gb ram + 128 gb),8779.0,69.0,128,4,Octa Core,Unisoc SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,50,8
+tecno,tecno spark 10 5g (8gb ram + 256gb),14999.0,80.0,256,8,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,2,50,8
+nokia,nokia c32,7684.0,68.0,64,4,Octa Core,Unisoc SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,50,8
+lava,lava yuva 2 pro,7697.0,65.0,64,4,Octa Core,Helio G37,5000,10.0,Fast Charging,6.5,1600,720,120.0,Punch Hole,2.3,1,3,13,5
+vivo,vivo y02 (2gb ram + 32gb),9499.0,79.0,32,2,Octa Core Processor,Helio,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,1,8,5
+tecno,tecno spark go 2023,6573.0,62.0,32,3,Quad Core,Helio A22,5000,10.0,Fast Charging,6.56,720,1600,120.0,Punch Hole,2.0,1,2,13,5
+infinix,infinix hot 20 play,7499.0,67.0,64,4,Octa Core,Helio G37,6000,18.0,Fast Charging,6.82,720,1640,90.0,Punch Hole,2.3,1,2,13,8
+oneplus,oneplus 10r prime edition,29999.0,85.0,128,8,Octa Core,Dimensity 8100 Max,5000,80.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+vivo,vivo v25 (12gb ram + 256gb),27385.0,85.0,256,12,Octa Core,Dimensity  900,4500,44.0,Fast Charging,6.44,1080,2408,90.0,Water Drop Notch,2.0,1,3,64,50
+realme,realme narzo 50i prime (4gb ram + 64gb),6899.0,64.0,64,4,Octa Core,Tiger T612,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.82,1,1,8,5
+apple,apple iphone 14 (512gb),86999.0,82.0,512,6,Hexa Core,Bionic A15,3279,33.0,Fast Charging,6.1,1170,2532,120.0,Punch Hole,3.22,1,2,12,12
+infinix,infinix zero 20,17999.0,87.0,128,8,Octa Core,Helio G99,4500,45.0,Fast Charging,6.7,1080,2400,90.0,Water Drop Notch,2.2,1,3,108,60
+oppo,oppo a77,12298.0,70.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1600,120.0,Punch Hole,2.3,1,2,50,8
+realme,realme narzo 50 pro 5g (8gb ram + 128gb),18499.0,80.0,128,8,Octa Core,Dimensity 920 5G,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.5,1,3,48,16
+infinix,infinix hot 12 play,8999.0,66.0,64,4,Octa Core,Tiger T610,6000,18.0,Fast Charging,6.82,1640,720,90.0,Punch Hole,1.82,1,2,13,8
+iqoo,iqoo z6 4g,13499.0,77.0,128,4,Octa Core,Snapdragon  680,5000,44.0,Fast Charging,6.44,1080,2400,120.0,Water Drop Notch,2.4,1,3,50,16
+samsung,samsung galaxy a13 (4gb ram + 128gb),9799.0,75.0,128,4,2 GHz Processor,Octa Core,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.3,1,4,50,8
+samsung,samsung galaxy a13 (6gb ram + 128gb),10849.0,78.0,128,6,2 GHz Processor,Octa Core,5000,25.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.3,1,4,50,8
+samsung,samsung galaxy a03 (4gb ram + 64gb),6899.0,70.0,64,4,Octa Core,Unisoc  T606,5000,15.0,Fast Charging,6.5,720,1560,120.0,Punch Hole,2.0,1,2,48,5
+vivo,vivo t1 pro,22990.0,81.0,128,6,Octa Core,Snapdragon 778G,4700,66.0,Fast Charging,6.44,1080,2404,90.0,Water Drop Notch,2.4,1,3,64,16
+samsung,samsung galaxy s22 plus 5g (8gb ram + 256gb),88999.0,88.0,256,8,Octa Core,Snapdragon  8 Gen1,4500,45.0,Fast Charging,6.6,1080,2340,120.0,Punch Hole,3.0,1,3,50,10
+realme,realme 9 pro plus 5g (8gb ram + 256gb),28881.0,82.0,256,8,Octa Core,Dimensity  920 5G,4500,60.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.5,1,3,50,16
+tecno,tecno pova 3,10598.0,74.0,64,4,Octa Core,Helio G88,7000,33.0,Fast Charging,6.95,1080,2460,90.0,Punch Hole,2.0,1,3,50,8
+poco,poco m4 pro 4g,12490.0,77.0,64,6,Octa Core,Helio G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,3,64,16
+xiaomi,xiaomi redmi note 11 pro plus 5g (8gb ram + 128gb),21099.0,86.0,128,8,Octa Core,Snapdragon  695,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+realme,realme 9 pro plus 5g,27999.0,78.0,128,6,Octa Core,Dimensity  920 5G,4500,60.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.5,1,3,50,16
+motorola,motorola moto g51 5g,14999.0,77.0,64,4,Octa Core,Snapdragon  480+,5000,33.0,Fast Charging,6.8,1080,2400,120.0,Punch Hole,2.2,1,3,50,13
+iqoo,iqoo z5 5g (12gb ram + 256gb),25990.0,84.0,256,12,Octa Core,Snapdragon 778G,5000,44.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.4,1,3,64,16
+realme,realme narzo 50i (4gb ram + 64gb),7499.0,62.0,64,4,Octa Core,Unisoc  SC9863A,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+tecno,tecno spark 8 pro,8099.0,72.0,64,4,Octa Core,Helio G85,5000,33.0,Fast Charging,6.8,1080,2460,120.0,Punch Hole,2.0,1,3,48,8
+vivo,vivo y73 2021,17999.0,80.0,128,8,Octa Core,Helio G95,4000,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.05,1,3,64,16
+realme,realme 9 4g,16790.0,81.0,128,6,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.4,1,3,108,16
+motorola,motorola moto g40 fusion,13989.0,77.0,64,4,Octa Core,Snapdragon  732G,6000,20.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.3,1,3,64,16
+vivo,vivo x70 pro plus 5g,54990.0,79.0,256,12,Octa Core,Snapdragon  888+,4500,55.0,Fast Charging,6.78,1440,3200,120.0,Punch Hole,2.9,1,4,50,32
+oppo,oppo reno 6,26999.0,83.0,128,8,Octa Core,Dimensity 900,4300,65.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.0,1,3,64,32
+samsung,samsung galaxy a22,12990.0,76.0,128,6,Octa Core,Helio G80,5000,15.0,Fast Charging,6.4,720,1600,120.0,Punch Hole,2.0,1,4,48,13
+samsung,samsung galaxy s21 5g (8gb ram + 256gb),73999.0,88.0,256,8,Octa Core,Exynos  2100,4000,25.0,Fast Charging,6.2,1080,2400,120.0,Punch Hole,2.9,1,3,64,10
+xiaomi,xiaomi redmi 9 power,12499.0,74.0,64,4,Octa Core,Snapdragon  662,6000,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,48,8
+apple,apple iphone 12 (256gb),63999.0,76.0,256,4,Hexa Core,Bionic A14,5000,20.0,Fast Charging,6.1,0,0,120.0,Punch Hole,3.1,0,1,0,0
+vivo,vivo v20,29999.0,85.0,128,8,Octa Core,Snapdragon  720G,4000,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.3,1,3,64,44
+poco,poco m2 pro,10480.0,76.0,64,4,Octa Core,Snapdragon 720G,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+oppo,oppo a31 2020 (6gb ram + 128gb),12490.0,72.0,128,6,Octa Core,Helio P35,4230,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,3,12,8
+samsung,samsung galaxy a12,10945.0,71.0,64,4,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1560,120.0,Punch Hole,2.3,1,4,48,8
+xiaomi,xiaomi redmi note 8 pro (8gb ram + 128gb),17999.0,82.0,128,8,Octa Core,Helio  G90T,4500,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.05,1,4,64,20
+samsung,samsung galaxy a30s,11999.0,71.0,64,4,Octa Core,Exynos  7904,4000,15.0,Fast Charging,6.4,720,1560,120.0,Punch Hole,1.8,1,3,25,16
+samsung,samsung galaxy note 10,49990.0,87.0,256,8,Octa Core,Exynos  9825,3500,25.0,Fast Charging,6.3,1080,2280,120.0,Punch Hole,2.73,1,3,16,10
+samsung,samsung galaxy s10 lite,33990.0,86.0,128,8,Octa Core,Snapdragon  855,4500,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.8,1,3,48,32
+oneplus,oneplus 6 (8gb ram + 128gb),37999.0,77.0,128,8,Octa Core,Snapdragon 845,3300,33.0,Fast Charging,6.28,1080,2280,120.0,Punch Hole,2.8,1,2,20,16
+ikall,ikall z14 pro,8399.0,63.0,128,6,1.6 GHz Processor,Quad Core,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,1,13,8
+google,google pixel 8 (8gb ram + 256 gb),82999.0,78.0,256,8,Nine Core,Tensor G3,4575,30.0,Fast Charging,6.2,1080,2400,120.0,Punch Hole,3.0,1,2,50,10
+apple,apple iphone 15 plus (512gb),119900.0,86.0,512,6,Hexa Core,Bionic  A16,4383,33.0,Fast Charging,6.7,1290,2796,120.0,Punch Hole,3.46,1,2,48,12
+tecno,tecno spark 10 pro moon explorer edition,11390.0,81.0,128,8,Octa Core,Helio  G88,5000,18.0,Fast Charging,6.8,1080,2460,90.0,Punch Hole,2.0,1,2,50,32
+tecno,tecno camon 20 avocado art edition,14897.0,83.0,256,8,Octa Core,Helio G85,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,64,32
+itel,itel a05s,6499.0,79.0,32,2,Octa Core,Unisoc SC9863A,4000,33.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,1,5,5
+xiaomi,xiaomi redmi a2 plus ( 4gb ram + 128gb),7885.0,67.0,128,4,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+samsung,samsung galaxy z fold 5 (12gb ram + 512gb),164999.0,79.0,512,12,Octa Core,Snapdragon 8 Gen 2,4400,25.0,Fast Charging,7.6,1812,2176,120.0,Punch Hole,3.36,0,2,0,0
+nokia,nokia c12 pro (4gb ram + 64gb),7099.0,60.0,64,4,Octa Core,Unisoc SC9863A1,4000,33.0,Fast Charging,6.3,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+tecno,tecno spark go 2023 (4gb ram + 64gb),6998.0,65.0,64,4,Quad Core,Helio A22,5000,10.0,Fast Charging,6.56,720,1600,120.0,Punch Hole,2.0,1,2,13,5
+itel,itel a60,5635.0,79.0,32,2,Quad Core Processor,Unisoc  SC9832E,5000,33.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,2.3,1,2,8,5
+tecno,tecno pop 7 pro (3gb ram + 64gb),6099.0,63.0,64,3,Quad Core,Helio A22,5000,10.0,Fast Charging,6.56,720,1612,120.0,Punch Hole,2.0,1,2,12,5
+samsung,samsung galaxy a04s (4gb ram + 128gb),10799.0,72.0,128,4,Octa Core,Exynos 850,5000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,3,50,5
+poco,poco c50 (3gb ram + 32gb),5799.0,61.0,32,3,Quad Core,Helio A22,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,2,8,5
+vivo,vivo y16 (3gb ram + 64gb),10143.0,66.0,64,3,Octa Core,Helio P35,5000,10.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+infinix,infinix hot 20,13208.0,75.0,64,4,Octa Core,Dimensity 810,5000,18.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.4,1,2,50,8
+realme,realme gt neo 3t (8gb ram + 128gb),31999.0,81.0,128,8,Octa Core,Snapdragon 870,5000,80.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,3.2,1,3,64,16
+oppo,oppo a77 (4gb ram + 128 gb),13999.0,71.0,128,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.56,720,1600,120.0,Punch Hole,2.3,1,2,50,8
+xiaomi,xiaomi redmi a1,6778.0,79.0,32,2,Quad Core,Helio A22,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,2,8,5
+vivo,vivo t1x (6gb ram + 128gb),14500.0,77.0,128,6,Octa Core,Snapdragon 680,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.4,1,2,50,8
+iqoo,iqoo 9t 5g,49499.0,85.0,128,8,Octa Core,Snapdragon  8+ Gen1,4700,120.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.2,1,3,50,16
+poco,poco f4 (12gb ram + 256gb),33999.0,86.0,256,12,Octa Core,Snapdragon  870,4500,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.2,1,3,64,20
+motorola,motorola moto e32s (4gb ram + 64gb),9399.0,67.0,64,4,Octa Core,Helio G37,5000,18.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,1.8,1,3,16,8
+vivo,vivo x80 5g (12gb ram + 256gb),44990.0,88.0,256,12,Octa Core,Dimensity  9000,4500,80.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,3.05,1,3,50,32
+realme,realme narzo 50 5g (4gb ram + 64gb),15997.0,75.0,64,4,Octa Core,Dimensity 810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,3,48,16
+vivo,vivo t1 44w (8gb ram + 128gb),17970.0,82.0,128,8,Octa Core,Snapdragon 680,5000,44.0,Fast Charging,6.44,1080,2408,120.0,Punch Hole,2.4,1,3,50,16
+oppo,oppo a96 4g,15990.0,80.0,128,8,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.59,1080,2412,90.0,Punch Hole,2.4,1,2,50,16
+apple,apple iphone se 3 2022 (128gb),36999.0,61.0,128,4,Hexa Core,Bionic  A15,5000,20.0,Fast Charging,4.7,0,0,120.0,Punch Hole,3.22,0,1,0,0
+realme,realme c35 (4gb ram + 128gb),10879.0,72.0,128,4,Octa Core,Tiger  T616,5000,18.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.0,1,3,50,8
+xiaomi,xiaomi redmi note 11s (8gb ram + 128gb),16989.0,84.0,128,8,Octa Core,Helio  G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,4,108,16
+samsung,samsung galaxy m53 5g,25999.0,85.0,128,6,Octa Core,Dimensity  900 5G,5000,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,4,108,32
+infinix,infinix note 11 (6gb ram + 128gb),14499.0,77.0,128,6,Octa Core,Helio G88,5000,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.0,1,3,50,16
+infinix,infinix note 12,11999.0,74.0,64,4,Octa Core,Helio G88,5000,33.0,Fast Charging,6.7,2400,1080,120.0,Punch Hole,2.0,1,3,50,16
+infinix,infinix zero 5g,19999.0,82.0,128,8,Octa Core,Dimensity 900,4500,33.0,Fast Charging,6.78,1080,2400,120.0,Punch Hole,2.0,1,3,48,16
+vivo,vivo y15s,10730.0,66.0,32,3,Octa Core,Helio P35,5000,33.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,8
+samsung,samsung galaxy a03,9999.0,67.0,32,3,Octa Core,Unisoc  T606,5000,15.0,Fast Charging,6.5,720,1560,120.0,Punch Hole,2.0,1,2,48,5
+poco,poco m4 pro 5g (6gb ram + 128gb),16890.0,81.0,128,6,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+realme,realme gt neo2 5g (12gb ram + 256gb),35999.0,83.0,256,12,Octa Core,Snapdragon 870,5000,65.0,Fast Charging,6.62,2400,1080,120.0,Punch Hole,3.2,1,3,64,16
+motorola,motorola moto e40,8379.0,71.0,64,4,Octa Core,Tiger T700,5000,33.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,1.8,1,3,48,8
+oppo,oppo a55 4g,13900.0,73.0,64,4,Octa Core,Helio G35,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,3,50,16
+xiaomi,xiaomi redmi 10 (6gb ram + 128gb),11799.0,75.0,128,6,Octa Core,Snapdragon 680,6000,18.0,Fast Charging,6.7,720,1600,120.0,Punch Hole,2.4,1,2,50,5
+xiaomi,xiaomi redmi 10 prime,11752.0,74.0,64,4,Octa Core,Helio G88,6000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.0,1,4,50,8
+samsung,samsung galaxy z flip 3 5g (8gb ram + 256gb),59990.0,85.0,256,8,Octa Core,Snapdragon 888,3300,15.0,Fast Charging,6.7,1080,2640,120.0,Punch Hole,2.84,0,2,0,0
+micromax,micromax in note 2,9990.0,74.0,64,4,Octa Core,Helio G95,5000,30.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.05,1,4,48,16
+xiaomi,xiaomi redmi note 10t 5g,13999.0,75.0,64,4,Octa Core,Dimensity 700,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.2,1,3,48,8
+tecno,tecno phantom x,21999.0,84.0,256,8,Octa Core,Helio G95,4700,33.0,Fast Charging,6.7,1080,2340,90.0,Punch Hole,2.05,2,3,50,48
+samsung,samsung galaxy m32 (6gb ram + 128gb),16999.0,80.0,128,6,Octa Core,Helio G80,6000,15.0,Fast Charging,6.4,1080,2400,90.0,Water Drop Notch,2.0,1,4,64,20
+xiaomi,xiaomi mi 11 lite (8gb ram + 128gb),15999.0,82.0,128,8,Octa Core,Snapdragon 732G,4250,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.3,1,3,64,16
+samsung,samsung galaxy f42 5g,15999.0,80.0,128,6,Octa Core,Dimensity 700 5G,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.2,1,3,64,8
+realme,realme 8 5g (4gb ram + 64gb),15499.0,75.0,64,4,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.2,1,3,48,16
+poco,poco f3 gt,24990.0,79.0,128,6,Octa Core,Dimensity 1200,5065,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.0,1,3,64,16
+realme,realme x7 max,26999.0,84.0,128,8,Octa Core,Dimensity 1200,4500,50.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,3.0,1,3,64,16
+poco,poco x3 pro (8gb ram + 128gb),20990.0,85.0,128,8,Octa Core,Snapdragon 860,5160,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.96,1,4,48,20
+oneplus,oneplus 9 pro (12gb ram + 256gb),47990.0,89.0,256,12,Octa Core,Snapdragon 888,4500,65.0,Fast Charging,6.7,1440,3216,120.0,Punch Hole,2.84,1,4,48,16
+samsung,samsung galaxy m12,10999.0,72.0,64,4,Octa Core,Exynos  850,6000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,4,48,8
+micromax,micromax in note 1 (4gb ram + 128gb),7490.0,75.0,128,4,Octa Core,Helio G85,5000,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,4,48,16
+xiaomi,xiaomi mi 10t 5g (8gb ram + 128gb),22499.0,83.0,128,8,Octa Core,Snapdragon 865,5000,33.0,Fast Charging,6.67,2400,1080,144.0,Punch Hole,2.84,1,3,64,20
+xiaomi,xiaomi redmi note 9 pro (4gb ram + 128gb),15999.0,77.0,128,4,Octa Core,Snapdragon 720G,5020,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+samsung,samsung galaxy m01 core (2gb ram + 32gb),6490.0,79.0,32,2,Quad Core,Helio MT6739,3000,33.0,Fast Charging,5.3,720,1480,120.0,Punch Hole,1.5,1,1,8,5
+realme,realme 6 (6gb ram + 64gb),14999.0,77.0,64,6,Octa Core,Helio   G90T,4300,30.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.05,1,4,64,16
+motorola,motorola moto g 5g,20999.0,82.0,128,6,Octa Core,Snapdragon  750G,5000,20.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.2,1,3,48,16
+realme,realme x3 superzoom edition (12gb ram + 256gb),20790.0,83.0,256,12,Octa Core,Snapdragon 855+,4200,30.0,Fast Charging,6.57,1080,2400,120.0,Dual Punch Hole,2.96,2,4,64,32
+samsung,samsung galaxy m31s,18999.0,82.0,128,6,Octa Core,Exynos 9611,6000,25.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.3,1,4,64,32
+xiaomi,xiaomi redmi note 10,13999.0,75.0,64,4,Octa Core,Snapdragon 678,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,4,48,13
+vivo,vivo v19 (8gb ram + 256gb),17999.0,84.0,256,8,Octa Core,Snapdragon  712,4500,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.3,2,4,48,32
+xiaomi,xiaomi redmi note 9 pro max,18999.0,80.0,64,6,Octa Core,Snapdragon 720G,5020,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,64,32
+oppo,oppo reno 3 pro (8gb ram + 256gb),30000.0,87.0,256,8,Octa Core,Helio P95,4025,30.0,Fast Charging,6.4,1080,2400,120.0,Punch Hole,2.2,2,4,64,44
+samsung,samsung galaxy m31 (6gb ram +128gb),18999.0,82.0,128,6,Octa Core,Exynos 9611,6000,15.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.3,1,4,64,32
+samsung,samsung galaxy note 20,86000.0,86.0,256,8,Octa Core,Exynos  990,4300,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.73,1,3,64,10
+xiaomi,xiaomi redmi 9,8099.0,68.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+xiaomi,xiaomi redmi 8 (4gb ram + 64gb),10780.0,66.0,64,4,Octa Core,Snapdragon 439,5000,18.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.0,1,2,12,8
+motorola,motorola moto g8 plus,9990.0,77.0,64,4,Octa Core,Snapdragon 665,4000,15.0,Fast Charging,6.3,1080,2280,120.0,Punch Hole,2.0,1,3,48,25
+vivo,vivo y12 (3gb ram + 64gb),11000.0,68.0,64,3,Octa Core,Helio  P22,5000,33.0,Fast Charging,6.35,720,1544,120.0,Punch Hole,2.0,1,3,13,8
+vivo,vivo y91,10000.0,79.0,32,2,Octa Core,Helio P22,4030,33.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.0,1,2,13,8
+xiaomi,xiaomi redmi y2,8074.0,62.0,32,3,Octa Core,Snapdragon 625,3080,33.0,Fast Charging,5.99,720,1440,120.0,Punch Hole,2.0,1,2,12,16
+xiaomi,xiaomi redmi note 5 pro,11999.0,68.0,64,4,Octa Core,Snapdragon 636,4000,33.0,Fast Charging,5.99,1080,2160,120.0,Punch Hole,1.8,1,2,12,20
+motorola,motorola moto e4 plus,5499.0,79.0,32,3,Quad Core,Helio MT6737,5000,33.0,Fast Charging,5.5,720,1280,120.0,Punch Hole,1.3,1,1,13,5
+apple,apple iphone 6 plus (64gb),48999.0,79.0,64,1,Dual Core,Apple,2915,33.0,Fast Charging,5.5,1080,1920,120.0,Punch Hole,1.4,1,1,8,1
+nokia,nokia c32 (6gb ram + 128 gb),10498.0,72.0,128,6,Octa Core,Unisoc SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,50,8
+apple,apple iphone 15 pro (1tb),184900.0,89.0,1024,8,Hexa Core,Bionic  A17 Pro,3274,33.0,Fast Charging,6.1,1179,2556,120.0,Dynamic Island,3.78,1,3,48,12
+apple,apple iphone 15 (512gb),109900.0,85.0,512,6,Hexa Core,Bionic  A16,3349,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,2,48,12
+lava,lava yuva 2,6999.0,62.0,64,3,Octa Core,Unisoc T606,5000,10.0,Fast Charging,6.5,1600,720,90.0,Water Drop Notch,2.0,1,2,13,5
+samsung,samsung galaxy z flip 5 (8gb ram + 512gb),109999.0,88.0,512,8,Octa Core,Snapdragon 8 Gen 2,3700,25.0,Fast Charging,6.7,1080,2640,120.0,Punch Hole,3.2,0,2,0,0
+itel,itel s23 (4gb ram +128 gb),7699.0,70.0,128,4,1.6 GHz Processor,Octa Core,5000,10.0,Fast Charging,6.6,1600,720,90.0,Water Drop Notch,2.3,1,2,50,8
+ikall,ikall s1 pro,9499.0,66.0,128,6,Quad Core,unisoc,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,1.6,1,3,13,8
+ikall,ikall s1,9489.0,66.0,128,6,Quad Core,unisoc,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,1.6,1,3,13,8
+samsung,samsung galaxy a14 4g (4gb ram + 128 gb),13999.0,75.0,128,4,Octa Core,Exynos  850,5000,15.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.0,1,3,50,13
+nokia,nokia c22 (4gb ram + 64gb),7599.0,64.0,64,4,Octa Core,Unisoc SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,13,8
+ikall,ikall z19 pro ultra,8349.0,65.0,128,6,1.6 GHz Processor,Hexa Core,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,8
+tecno,tecno spark go 2023 (3gb ram + 64gb),6998.0,64.0,64,3,Quad Core,Helio A22,5000,10.0,Fast Charging,6.56,720,1600,120.0,Punch Hole,2.0,1,2,13,5
+itel,itel p40 (2gb ram + 64gb),5999.0,79.0,64,2,Octa Core,Spreadtrum  SC9863A,6000,18.0,Fast Charging,6.6,720,1612,120.0,Punch Hole,1.6,1,2,13,5
+realme,realme c33 2023 (4gb ram + 128gb),10499.0,71.0,128,4,Octa Core,Unisoc T612,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.8,1,2,50,5
+tecno,tecno spark 10 5g,12158.0,74.0,64,4,Octa Core,Dimensity 6020,5000,18.0,Fast Charging,6.56,720,1612,90.0,Water Drop Notch,2.2,1,2,50,8
+samsung,samsung galaxy s23 plus (8gb ram + 512gb),104999.0,89.0,512,8,Octa Core,Snapdragon 8 Gen 2,4700,45.0,Fast Charging,6.6,1080,2340,120.0,Punch Hole,3.36,1,3,50,12
+samsung,samsung galaxy a04e (3gb ram + 64gb),8990.0,66.0,64,3,Octa Core,Helio P35,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+samsung,samsung galaxy a04e (4gb ram + 128gb),11399.0,69.0,128,4,Octa Core,Helio P35,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+motorola,motorola moto e22s,7988.0,70.0,64,4,Octa Core,Helio G37,5000,10.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,2.3,1,2,16,8
+xiaomi,xiaomi redmi 10a (6gb ram + 128gb),11999.0,70.0,128,6,Octa Core,Helio  G25,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+realme,realme gt neo 3t (8gb ram + 256gb),33999.0,82.0,256,8,Octa Core,Snapdragon 870,5000,80.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,3.2,1,3,64,16
+apple,apple iphone 14 pro (512gb),137990.0,86.0,512,6,Hexa Core,Bionic  A16,3200,33.0,Fast Charging,6.1,1179,2556,120.0,Punch Hole,3.46,1,3,48,12
+xiaomi,xiaomi redmi note 11se,13470.0,80.0,64,6,Octa Core,Helio G95,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.05,1,4,64,13
+oneplus,oneplus 10t (12gb ram + 256gb),44950.0,87.0,256,12,Octa Core,Snapdragon 8+ Gen1,4800,150.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,3.2,1,3,50,16
+infinix,infinix note 12 5g,15999.0,78.0,64,6,Octa Core,Dimensity 810 5G,5000,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.4,1,3,50,16
+poco,poco f4 5g (8gb ram + 128gb),29999.0,85.0,128,8,Octa Core,Snapdragon  870,4500,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,3.2,1,3,64,20
+realme,realme narzo 50i prime,7199.0,61.0,32,3,Octa Core,Tiger T612,5000,10.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.82,1,1,8,5
+motorola,motorola moto e32s,8999.0,65.0,32,3,Octa Core,Helio G37,5000,18.0,Fast Charging,6.5,720,1600,90.0,Punch Hole,1.8,1,3,16,8
+infinix,infinix note 12 turbo,12999.0,79.0,128,8,Octa Core,Helio G96,5000,33.0,Fast Charging,6.7,2400,1080,120.0,Punch Hole,2.0,1,3,50,16
+iqoo,iqoo z6 pro 5g (12gb ram + 256gb),27499.0,82.0,256,12,Octa Core,Snapdragon  778G,4700,66.0,Fast Charging,6.44,1080,2404,90.0,Water Drop Notch,2.4,1,3,64,16
+vivo,vivo t1x 4g,11999.0,74.0,64,4,Octa Core,Snapdragon 680,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.4,1,2,50,8
+motorola,motorola moto g52 (6gb ram + 128gb),14500.0,79.0,128,6,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.6,2460,1080,90.0,Punch Hole,2.4,1,3,50,16
+realme,realme 9 4g (8gb ram + 128gb),17999.0,84.0,128,8,Octa Core,Snapdragon 680,5000,33.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.4,1,3,108,16
+tecno,tecno spark 8c (4gb ram + 64gb),8499.0,63.0,64,4,Octa Core,Unisoc  T606,5000,33.0,Fast Charging,6.6,720,1612,90.0,Water Drop Notch,2.0,1,2,13,8
+realme,realme c31 (4gb ram + 64gb),9999.0,65.0,64,4,Octa Core,Tiger T612,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.82,1,3,13,5
+iqoo,iqoo z6 5g (6gb ram + 128gb),15999.0,80.0,128,6,Octa Core,Snapdragon  695,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Water Drop Notch,2.2,1,3,50,16
+xiaomi,xiaomi redmi note 11 pro 4g (8gb ram + 128gb),17899.0,83.0,128,8,Octa Core,Helio  G96,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.05,1,4,108,16
+apple,apple iphone se 3 2022 (256gb),58900.0,61.0,256,4,Hexa Core,Bionic  A15,5000,20.0,Fast Charging,4.7,0,0,120.0,Punch Hole,3.22,0,1,0,0
+realme,realme 9i (4gb ram + 128gb),13999.0,75.0,128,4,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.6,1080,2412,90.0,Punch Hole,2.4,1,3,50,16
+poco,poco m4 pro 4g (8gb ram + 128gb),13999.0,81.0,128,8,Octa Core,Helio G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,3,64,16
+realme,realme narzo 50,12999.0,74.0,64,4,Octa Core,Helio G96,5000,33.0,Fast Charging,6.6,1080,2412,120.0,Punch Hole,2.0,1,3,50,16
+poco,poco m4 pro 5g (8gb ram + 128gb),18999.0,82.0,128,8,Octa Core,Dimensity  810 5G,5000,33.0,Fast Charging,6.6,1080,2400,90.0,Punch Hole,2.4,1,2,50,16
+realme,realme 9 pro plus 5g (8gb ram + 128gb),19999.0,81.0,128,8,Octa Core,Dimensity  920 5G,4500,60.0,Fast Charging,6.4,1080,2400,90.0,Punch Hole,2.5,1,3,50,16
+oppo,oppo a76,15770.0,73.0,128,6,Octa Core,Snapdragon  680,5000,33.0,Fast Charging,6.56,720,1612,90.0,Punch Hole,2.4,1,2,13,8
+tecno,tecno spark 9t,7498.0,72.0,64,4,Octa Core,Helio G35,5000,18.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,2.3,1,3,50,8
+xiaomi,xiaomi 11i 5g (8gb ram + 128gb),22990.0,83.0,128,8,Octa Core,Dimensity  920 5G,5160,67.0,Fast Charging,6.67,2400,1080,120.0,Punch Hole,2.5,1,3,108,16
+motorola,motorola edge 30 pro 5g,32999.0,89.0,128,8,Octa Core,Snapdragon 8 Gen1,4800,68.0,Fast Charging,6.7,1080,2400,144.0,Punch Hole,3.0,1,3,50,60
+infinix,infinix note 12 pro,16999.0,83.0,256,8,Octa Core,Helio  G99,5000,33.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.2,1,3,108,16
+vivo,vivo y21e,10300.0,69.0,64,3,Octa Core,Snapdragon  680,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.4,1,2,13,8
+xiaomi,xiaomi 11i hypercharge 5g,21990.0,83.0,128,6,Octa Core,Dimensity  920 5G,4500,120.0,Fast Charging,6.67,2400,1080,120.0,Punch Hole,2.5,1,3,108,16
+realme,realme narzo 50i,6299.0,79.0,32,2,Octa Core,Unisoc  SC9863A,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+vivo,vivo y12g (3gb ram + 64gb),11990.0,68.0,64,3,Octa Core,Snapdragon  439,5000,33.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.0,1,3,13,8
+xiaomi,xiaomi redmi note 10 lite,12990.0,76.0,64,4,Octa Core,Snapdragon 720G,5020,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+realme,realme narzo 50a,10499.0,71.0,64,4,Octa Core,Helio  G85,6000,18.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,50,8
+realme,realme c11 2021 (4gb ram + 64gb),9999.0,61.0,64,4,Octa Core,SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+asus,asus rog phone 5s pro 5g,79999.0,89.0,512,18,Octa Core,Snapdragon  888+,6000,65.0,Fast Charging,6.78,1080,2448,144.0,Punch Hole,2.9,1,3,64,24
+vivo,vivo y33s,15900.0,80.0,128,8,Octa Core,Helio G80,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.0,1,3,50,16
+samsung,samsung galaxy a12 (6gb ram + 128gb),11980.0,75.0,128,6,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1560,120.0,Punch Hole,2.3,1,4,48,8
+poco,poco m3 (4gb ram + 64gb),10240.0,74.0,64,4,Octa Core,Snapdragon 662,6000,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,3,48,8
+vivo,vivo y53s,16900.0,79.0,128,8,Octa Core,Helio G80,5000,19.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.0,1,3,64,16
+oneplus,oneplus nord ce 5g (8gb ram + 128gb),24990.0,82.0,128,8,Octa Core,Snapdragon 750G,4500,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.2,1,3,64,16
+oppo,oppo a16,12399.0,69.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.3,1,3,13,8
+poco,poco m3 pro 5g,12988.0,75.0,64,4,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.2,1,3,48,8
+motorola,motorola moto g40 fusion (6gb ram + 128gb),17299.0,81.0,128,6,Octa Core,Snapdragon  732G,6000,20.0,Fast Charging,6.78,1080,2460,120.0,Punch Hole,2.3,1,3,64,16
+samsung,samsung galaxy a52 (8gb ram + 128gb),24990.0,86.0,128,8,Octa Core,Snapdragon  720G,4500,25.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.3,1,4,64,32
+micromax,micromax in 1,7990.0,74.0,64,4,Octa Core,Helio G80,5000,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,3,48,8
+xiaomi,xiaomi redmi note 10 (6gb ram + 128gb),16384.0,78.0,128,6,Octa Core,Snapdragon 678,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,4,48,13
+iqoo,iqoo 9 5g,42990.0,84.0,128,8,Octa Core,Snapdragon  888+,4350,120.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,2.9,1,3,48,16
+vivo,vivo y20g (6gb ram +128gb),14990.0,73.0,128,6,Octa Core,Helio G80,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.0,1,3,13,8
+samsung,samsung galaxy s21 plus 5g (8gb ram + 256gb),85999.0,89.0,256,8,Octa Core,Exynos 2100,4800,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.9,1,3,64,10
+oppo,oppo reno 5 pro 5g,30999.0,84.0,128,8,Octa Core,Dimensity 1000+,4350,65.0,Fast Charging,6.53,1080,2400,90.0,Punch Hole,2.6,1,4,64,32
+realme,realme x3 superzoom edition (8gb ram + 256gb),19790.0,82.0,256,8,Octa Core,Snapdragon 855+,4200,30.0,Fast Charging,6.57,1080,2400,120.0,Dual Punch Hole,2.96,2,4,64,32
+poco,poco m3,10799.0,75.0,64,6,Octa Core,Snapdragon 662,6000,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,3,48,8
+micromax,micromax in note 1,7490.0,75.0,64,4,Octa Core,Helio G85,5000,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.0,1,4,48,16
+oppo,oppo a15,8848.0,66.0,32,3,Octa Core,Helio P35,4230,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.3,1,3,13,5
+vivo,vivo y20 (6gb ram + 64gb),16999.0,71.0,64,6,Octa Core,Snapdragon 460,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,1.8,1,3,13,8
+realme,realme 7 (8gb ram + 128gb),17490.0,82.0,128,8,Octa Core,Helio  G95,5000,30.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.05,1,4,64,16
+realme,realme x7 pro,29999.0,84.0,128,8,Octa Core,Dimensity 1000+,4500,65.0,Fast Charging,6.55,1080,2400,120.0,Punch Hole,2.6,1,4,64,32
+xiaomi,xiaomi redmi 9 prime,11400.0,72.0,64,4,Octa Core,Helio G80,5020,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,13,8
+oppo,oppo reno 4 pro,28900.0,86.0,128,8,Octa Core,Snapdragon  720G,4000,65.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.3,1,4,48,32
+samsung,samsung galaxy a21s (6gb ram + 64gb),12199.0,74.0,64,6,Octa Core,Exynos 850,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,4,48,13
+samsung,samsung galaxy a21s,15775.0,72.0,64,4,Octa Core,Exynos 850,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,4,48,13
+realme,realme x50 pro 5g (12gb ram + 256gb),32490.0,87.0,256,12,Octa Core,Snapdragon 865,4200,65.0,Fast Charging,6.44,1080,2400,90.0,Dual Punch Hole,2.84,2,4,64,32
+vivo,vivo v19,23999.0,83.0,128,8,Octa Core,Snapdragon  712,4500,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.3,2,4,48,32
+samsung,samsung galaxy m11,9999.0,66.0,32,3,Octa Core,Snapdragon  450,5000,33.0,Fast Charging,6.4,720,1560,120.0,Punch Hole,1.8,1,3,13,8
+xiaomi,xiaomi mi 10 5g,52990.0,89.0,128,8,Octa Core,Snapdragon  865,4780,30.0,Fast Charging,6.67,1080,2340,90.0,Punch Hole,2.84,1,4,108,20
+oppo,oppo f11 (6gb ram + 128gb),17990.0,75.0,128,6,Octa Core,Helio P70 (12nm),4020,33.0,Fast Charging,6.5,1080,2340,120.0,Punch Hole,2.1,1,2,48,16
+xiaomi,xiaomi redmi note 7s,9290.0,69.0,32,3,Octa Core,Qualcomm Snapdragon 660,4000,33.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.2,1,2,48,13
+xiaomi,xiaomi redmi k20 pro,28999.0,79.0,128,6,Octa Core,Snapdragon  855,4000,27.0,Fast Charging,6.39,1080,2340,120.0,Punch Hole,2.8,1,3,48,20
+samsung,samsung galaxy j6 (4gb ram + 64gb),10490.0,61.0,64,4,Octa Core,Exynos 7870,3000,33.0,Fast Charging,5.6,720,1480,120.0,Punch Hole,1.6,1,1,13,8
+xiaomi,xiaomi mi a2,11999.0,67.0,64,4,Octa Core,Snapdragon 660,3010,33.0,Fast Charging,5.99,1080,2160,120.0,Punch Hole,2.2,1,2,20,20
+lenovo,lenovo k8 plus,7990.0,64.0,32,3,Octa Core,Helio P25,4000,33.0,Fast Charging,5.2,1080,1920,120.0,Punch Hole,2.5,1,2,13,8
+samsung,samsung galaxy c9 pro,14990.0,70.0,64,6,Octa Core,Snapdragon 653,4000,33.0,Fast Charging,6.0,1080,1920,120.0,Punch Hole,1.95,1,1,16,16
+samsung,samsung galaxy note 8,31999.0,75.0,64,6,Octa Core,Exynos 8895,3300,33.0,Fast Charging,6.3,1440,2960,120.0,Punch Hole,2.3,1,2,12,8
+blackberry,blackberry keyone,22999.0,66.0,64,4,Octa Core,Snapdragon 625,3505,33.0,Fast Charging,4.5,1080,1620,120.0,Punch Hole,2.0,1,1,12,8
+apple,apple iphone 15 pro (512gb),164900.0,89.0,512,8,Hexa Core,Bionic  A17 Pro,3274,33.0,Fast Charging,6.1,1179,2556,120.0,Dynamic Island,3.78,1,3,48,12
+nokia,nokia c12 pro,6799.0,79.0,64,2,Octa Core,Unisoc SC9863A1,4000,33.0,Fast Charging,6.3,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+oppo,oppo a55 4g (4gb ram + 128gb),15999.0,74.0,128,4,Octa Core,Helio G35,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,3,50,16
+nokia,nokia c12,5899.0,79.0,64,2,Octa Core,Unisoc SC9863A1,3000,33.0,Fast Charging,6.3,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+infinix,infinix hot 20 (6gb ram+ 128gb),15321.0,78.0,128,6,Octa Core,Dimensity 810,5000,18.0,Fast Charging,6.6,1080,2408,120.0,Water Drop Notch,2.4,1,2,50,8
+lava,lava blaze nxt,8569.0,66.0,64,4,Octa Core,Helio G37,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,3,13,8
+lava,lava yuva pro,6862.0,79.0,32,3, Fast Charging,Helio,5000,10.0,Fast Charging,6.52,1600,720,120.0,Punch Hole,2.3,1,3,13,8
+samsung,samsung galaxy m32 prime edition (6gb ram + 128gb),14999.0,79.0,128,6,Octa Core,Helio G80,6000,15.0,Fast Charging,6.4,1080,2400,90.0,Water Drop Notch,2.0,1,4,64,20
+samsung,samsung galaxy z fold 4 (12gb ram + 512gb),149999.0,79.0,512,12,Octa Core,Snapdragon  8+ Gen1,4400,25.0,Fast Charging,7.6,1812,2176,120.0,Punch Hole,3.2,0,2,0,0
+vivo,vivo t1x (4gb ram + 128gb),12499.0,75.0,128,4,Octa Core,Snapdragon 680,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.4,1,2,50,8
+nokia,nokia c21 plus (4gb ram + 64gb),6779.0,64.0,64,4,Octa Core,Unisoc  SC9863A,5050,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,13,5
+vivo,vivo y15c (3gb ram + 64gb),9990.0,67.0,64,3,Octa Core,Helio P35,5000,33.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,2,13,8
+realme,realme gt neo 3 thor limited edition,36999.0,85.0,256,12,Octa Core,Dimensity  8100,5000,150.0,Fast Charging,6.7,1080,2412,120.0,Punch Hole,2.85,1,3,50,16
+lava,lava blaze,7249.0,63.0,64,3,Quad Core,Helio A22,5000,33.0,Fast Charging,6.5,1600,720,120.0,Punch Hole,2.0,1,3,13,8
+realme,realme c30 (3gb ram + 32gb),6999.0,60.0,32,3,Octa Core,Tiger T612,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.82,1,1,8,5
+iqoo,iqoo z6 pro 5g (8gb ram + 128gb),26990.0,80.0,128,8,Octa Core,Snapdragon  778G,4700,66.0,Fast Charging,6.44,1080,2404,90.0,Water Drop Notch,2.4,1,3,64,16
+iqoo,iqoo z6 4g (6gb ram + 128gb),14999.0,80.0,128,6,Octa Core,Snapdragon  680,5000,44.0,Fast Charging,6.44,1080,2400,120.0,Water Drop Notch,2.4,1,3,50,16
+nokia,nokia g21 (6gb ram + 128gb),13499.0,75.0,128,6,Octa Core,Unisoc  T606,5050,18.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,3,50,8
+vivo,vivo y21g,13900.0,65.0,64,4,Octa Core,Helio G70,5000,18.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.0,1,2,13,8
+infinix,infinix smart 6 plus,6990.0,63.0,64,3,Octa Core,Helio G25,5000,33.0,Fast Charging,6.82,720,1600,120.0,Punch Hole,2.0,1,2,8,5
+oppo,oppo a16e,9200.0,65.0,32,3,Octa Core,Helio P22,4230,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,1,13,5
+lava,lava z21,5199.0,79.0,32,2,32 GB inbuilt,2 GB RAM,5000,5.0,Fast Charging,5.0,0,0,120.0,Punch Hole,2.3,0,1,0,0
+poco,poco m4 pro 4g (6gb ram + 128gb),13990.0,79.0,128,6,Octa Core,Helio G96,5000,33.0,Fast Charging,6.43,1080,2400,90.0,Punch Hole,2.05,1,3,64,16
+nokia,nokia c21 plus,5399.0,61.0,32,3,Octa Core,Unisoc  SC9863A,5050,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,2,13,5
+nokia,nokia g21,12999.0,72.0,64,4,Octa Core,Unisoc  T606,5050,18.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,3,50,8
+xiaomi,xiaomi redmi note 11 pro 4g,16490.0,81.0,128,6,Octa Core,Helio  G96,5000,67.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.05,1,4,108,16
+tecno,tecno spark 9,9699.0,69.0,128,6,Octa Core,Helio G37,5000,33.0,Fast Charging,6.6,720,1600,90.0,Water Drop Notch,2.3,1,2,13,8
+tecno,tecno pop 5 pro,6840.0,79.0,32,3,Quad Core,Helio A22,6000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,2,8,5
+vivo,vivo y33t,16990.0,81.0,128,8,Octa Core,Snapdragon 680,5000,18.0,Fast Charging,6.58,1080,2408,90.0,Water Drop Notch,2.4,1,3,50,16
+realme,realme narzo 50a prime,8999.0,73.0,64,4,Octa Core,Tiger T612,5000,18.0,Fast Charging,6.6,1080,2408,120.0,Punch Hole,1.82,1,3,50,8
+vivo,vivo y01,8888.0,61.0,32,2,Octa Core,Helio P35,5000,33.0,Fast Charging,6.51,720,1600,120.0,Punch Hole,2.3,1,1,8,5
+infinix,infinix note 11s (8gb ram + 128gb),15999.0,79.0,128,8,Octa Core,Helio G96,5000,33.0,Fast Charging,6.95,1080,2460,120.0,Punch Hole,2.05,1,3,50,16
+tecno,tecno spark 8 (4gb ram + 64gb),7199.0,64.0,64,4,Octa Core,Helio A25,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.8,1,2,16,8
+vivo,vivo y21t,13680.0,74.0,128,4,Octa Core,Snapdragon 680,5000,18.0,Fast Charging,6.51,1600,720,90.0,Water Drop Notch,2.4,1,3,50,8
+vivo,vivo y20t,13120.0,70.0,64,6,Octa Core,Snapdragon 662,5000,18.0,Fast Charging,6.51,1600,720,120.0,Punch Hole,2.0,1,3,13,8
+poco,poco c31 (4gb ram + 64gb),8510.0,68.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.3,1,3,13,5
+xiaomi,xiaomi redmi note 10 lite (4gb ram + 128gb),11990.0,77.0,128,4,Octa Core,Snapdragon 720G,5020,18.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+vivo,vivo x70 pro 5g (8gb ram + 256gb),45999.0,86.0,256,8,Octa Core,Dimensity 1200,4450,44.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,3.0,1,4,50,32
+samsung,samsung galaxy f42 5g (8gb ram + 128gb),18490.0,82.0,128,8,Octa Core,Dimensity 700 5G,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.2,1,3,64,8
+xiaomi,xiaomi redmi 9 activ (6gb ram + 128gb),9390.0,72.0,128,6,Octa Core,Helio G35,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.3,1,2,13,5
+realme,realme narzo 50a (4gb ram + 128gb),10499.0,73.0,128,4,Octa Core,Helio  G85,6000,18.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,50,8
+motorola,motorola moto g31,11999.0,75.0,64,4,Octa Core,Helio  G85,5000,20.0,Fast Charging,6.47,1080,2400,120.0,Punch Hole,2.0,1,3,50,13
+tecno,tecno spark 8p,8199.0,72.0,64,4,Octa Core,Helio G85,5000,18.0,Fast Charging,6.6,1080,2400,90.0,Water Drop Notch,2.0,1,3,50,8
+infinix,infinix hot 11s (4gb ram + 128gb),9139.0,73.0,128,4,Octa Core,Helio G88,5000,33.0,Fast Charging,6.78,1080,2480,90.0,Punch Hole,2.0,1,3,50,8
+oppo,oppo f19s,17199.0,79.0,128,6,Octa Core,Snapdragon 662,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.0,1,3,48,16
+samsung,samsung galaxy a03s (4gb ram + 64gb),12999.0,69.0,64,4,Octa Core,Helio P35,5000,15.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,3,13,5
+nokia,nokia c20 plus (3gb ram + 32gb),5399.0,61.0,32,3,Octa Core,Unisoc  SC9863A,4950,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.6,1,2,8,5
+samsung,samsung galaxy a22 5g (8gb ram + 128gb),18699.0,81.0,128,8,Octa Core,Dimensity 700 5G,5000,15.0,Fast Charging,6.6,1080,2408,90.0,Water Drop Notch,2.2,1,3,48,8
+realme,realme narzo 30 (6gb ram + 128gb),14999.0,78.0,128,6,Octa Core,Helio G95,5000,30.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.05,1,3,48,16
+micromax,micromax in 2b,6899.0,66.0,64,4,Octa Core,Unisoc  T610,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.8,1,2,13,5
+realme,realme c25s (4gb ram + 128gb),8999.0,69.0,128,4,Octa Core,Helio G85,6000,18.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,13,8
+poco,poco m3 pro 5g (6gb ram + 128gb),15390.0,79.0,128,6,Octa Core,Dimensity 700 5G,5000,18.0,Fast Charging,6.5,1080,2400,90.0,Punch Hole,2.2,1,3,48,8
+realme,realme c21y,9499.0,62.0,32,3,Octa Core,Unisoc T610,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.8,1,3,13,5
+infinix,infinix hot 10s (6gb ram + 64gb),9358.0,72.0,64,6,Octa Core,Helio G85,6000,33.0,Fast Charging,6.82,1640,720,90.0,Punch Hole,2.0,1,3,48,8
+xiaomi,xiaomi redmi note 10s (6gb ram + 128gb),16490.0,79.0,128,6,Octa Core,Helio G95,5000,33.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.05,1,4,64,13
+tecno,tecno spark 7,6790.0,61.0,32,2,Octa Core,Helio A25,6000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,1.8,1,2,16,8
+vivo,vivo y72 5g,21000.0,78.0,128,8,Octa Core,Snapdragon 480,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.0,1,2,48,8
+realme,realme c11 2021,7499.0,61.0,32,2,Octa Core,SC9863A,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,1.6,1,1,8,5
+samsung,samsung galaxy a72 (8gb ram + 256gb),37999.0,88.0,256,8,Octa Core,Snapdragon  720G,5000,25.0,Fast Charging,6.7,1080,2400,90.0,Punch Hole,2.3,1,4,64,32
+oppo,oppo f19 pro (8gb ram + 256gb),21990.0,81.0,256,8,Octa Core,Helio P95,4310,30.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,4,48,16
+motorola,motorola moto g10 power,9989.0,72.0,64,4,Octa Core,Snapdragon 460,6000,20.0,Fast Charging,6.51,1600,720,120.0,Punch Hole,1.8,1,4,48,8
+motorola,motorola moto e7 power,9398.0,66.0,64,4,Octa Core,Helio G25,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,2,13,5
+oppo,oppo f19 pro,19990.0,80.0,128,8,Octa Core,Helio P95,4310,30.0,Fast Charging,6.43,1080,2400,120.0,Punch Hole,2.2,1,4,48,16
+vivo,vivo y31 (6gb ram + 128gb),16490.0,78.0,128,6,Octa Core,Snapdragon  662,5000,18.0,Fast Charging,6.58,1080,2408,120.0,Punch Hole,2.0,1,3,48,16
+iqoo,iqoo 7 (12gb ram + 256gb),30999.0,85.0,256,12,Octa Core,Snapdragon 870,4400,66.0,Fast Charging,6.62,1080,2400,120.0,Punch Hole,3.2,1,3,48,16
+xiaomi,xiaomi mi 11 lite,21999.0,79.0,128,6,Octa Core,Snapdragon 732G,4250,33.0,Fast Charging,6.55,1080,2400,90.0,Punch Hole,2.3,1,3,64,16
+infinix,infinix hot 10 play,7890.0,67.0,64,4,Octa Core,Helio  G35,6000,33.0,Fast Charging,6.82,720,1640,120.0,Punch Hole,2.3,1,2,13,8
+nokia,nokia 5.4,9300.0,70.0,64,4,Octa Core,Snapdragon 662,4000,33.0,Fast Charging,6.39,1560,720,120.0,Punch Hole,2.0,1,4,48,16
+samsung,samsung galaxy f12,10999.0,73.0,64,4,Octa Core,Exynos 850,6000,15.0,Fast Charging,6.5,720,1600,90.0,Water Drop Notch,2.0,1,4,48,8
+poco,poco c3 (4gb ram + 64gb),7980.0,69.0,64,4,Octa Core,Helio G35,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.3,1,3,13,5
+realme,realme narzo 20a,8499.0,65.0,32,3,Octa Core,Snapdragon 665,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,12,8
+vivo,vivo v20 se,19600.0,82.0,128,8,Octa Core,Snapdragon  665,4100,33.0,Fast Charging,6.44,1080,2400,120.0,Punch Hole,2.0,1,3,48,32
+poco,poco m2,10999.0,74.0,64,6,Octa Core,Helio G80,5000,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,13,8
+realme,realme x7,21990.0,77.0,128,6,Octa Core,Dimensity 800U,4310,50.0,Fast Charging,6.43,2400,1080,120.0,Punch Hole,2.4,1,3,64,16
+realme,realme narzo 20,10499.0,72.0,64,4,Octa Core,Helio G85,6000,18.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,48,8
+vivo,vivo y1s,7470.0,61.0,32,2,Octa Core,Helio P35,4030,33.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.3,1,1,13,5
+xiaomi,xiaomi redmi 9 prime (4gb ram + 128gb),11999.0,74.0,128,4,Octa Core,Helio G80,5020,18.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,13,8
+infinix,infinix hot 10,11999.0,72.0,128,6,Octa Core,Helio G70,5200,33.0,Fast Charging,6.78,720,1640,120.0,Punch Hole,2.0,1,4,16,8
+poco,poco c3,6590.0,66.0,32,3,Octa Core,Helio G35,5000,33.0,Fast Charging,6.53,720,1600,120.0,Punch Hole,2.3,1,3,13,5
+poco,poco m2 pro (6gb ram + 128gb),13999.0,79.0,128,6,Octa Core,Snapdragon 720G,5000,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,48,16
+xiaomi,xiaomi redmi 8a dual (3gb ram + 64gb),9990.0,66.0,64,3,Octa Core,Snapdragon  439,5000,18.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.0,1,2,13,8
+oppo,oppo a11k,8990.0,63.0,32,2,Octa Core,Helio P35,4230,33.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.3,1,2,13,5
+xiaomi,xiaomi redmi note 10 pro,16499.0,79.0,64,6,Octa Core,Snapdragon 732G,5020,33.0,Fast Charging,6.67,1080,2400,120.0,Punch Hole,2.3,1,4,64,16
+oppo,oppo a52,19999.0,75.0,128,6,Octa Core,Snapdragon  665,5000,18.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.0,1,4,12,16
+vivo,vivo x50,31080.0,80.0,128,8,Octa Core,Snapdragon 730,4200,33.0,Fast Charging,6.56,1080,2376,120.0,Punch Hole,2.2,1,4,48,32
+realme,realme narzo 10a,8690.0,62.0,32,3,Octa Core,Helio G70,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,3,12,5
+vivo,vivo y50,21000.0,78.0,128,8,Octa Core,Snapdragon 665,5000,33.0,Fast Charging,6.53,1080,2340,120.0,Punch Hole,2.0,1,4,13,16
+oppo,oppo a12,8990.0,64.0,32,3,Octa Core,Helio P35,4230,33.0,Fast Charging,6.22,1520,720,120.0,Punch Hole,1.8,1,2,13,5
+realme,realme 6 pro (6gb ram + 128gb),19990.0,82.0,128,6,Octa Core,Snapdragon 720G,4300,30.0,Fast Charging,6.6,1080,2400,90.0,Dual Punch Hole,2.3,2,4,64,16
+oppo,oppo reno 3 pro,25990.0,86.0,128,8,Octa Core,Helio P95,4025,30.0,Fast Charging,6.4,1080,2400,120.0,Punch Hole,2.2,2,4,64,44
+realme,realme x50 pro 5g (8gb ram + 128gb),27999.0,85.0,128,8,Octa Core,Snapdragon 865,4200,65.0,Fast Charging,6.44,1080,2400,90.0,Dual Punch Hole,2.84,2,4,64,32
+xiaomi,xiaomi redmi 8a dual,7499.0,63.0,32,2,Octa Core,Snapdragon  439,5000,18.0,Fast Charging,6.22,720,1520,120.0,Punch Hole,2.0,1,2,13,8
+motorola,motorola moto g9,9900.0,70.0,64,4,Octa Core,Snapdragon 662,5000,20.0,Fast Charging,6.5,1600,720,120.0,Punch Hole,2.0,1,3,48,8
+realme,realme c3,9999.0,62.0,32,3,Octa Core,Helio G70,5000,33.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.0,1,2,12,5
+oppo,oppo find x2,57500.0,89.0,256,12,Octa Core,Snapdragon  865,4200,65.0,Fast Charging,6.7,1440,3168,120.0,Punch Hole,2.84,1,3,48,32
+realme,realme x2 pro (6gb ram + 64gb),21999.0,79.0,64,6,Octa Core,Snapdragon 855+,4000,50.0,Fast Charging,6.5,1080,2400,120.0,Punch Hole,2.96,1,4,64,16
+samsung,samsung galaxy a70s (8gb ram + 128gb),24840.0,83.0,128,8,Octa Core,Snapdragon 675,4500,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.0,1,3,64,32
+samsung,samsung galaxy a20s (4gb ram+64gb),12990.0,70.0,64,4,Octa Core,Snapdragon 450,4000,15.0,Fast Charging,6.5,720,1560,120.0,Punch Hole,1.8,1,3,13,8
+samsung,samsung galaxy m21,12990.0,76.0,64,4,Octa Core,Exynos 9611,6000,15.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,2.3,1,3,48,20
+xiaomi,xiaomi mi a3 (6gb ram + 128gb),15990.0,77.0,128,6,Octa Core,Snapdragon  665,4030,18.0,Fast Charging,6.08,720,1560,120.0,Punch Hole,2.0,1,3,48,32
+realme,realme 5 pro (6gb ram + 64gb),15490.0,78.0,64,6,Octa Core,Snapdragon 712,4035,20.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.3,1,4,48,16
+realme,realme 5 pro,13990.0,74.0,64,4,Octa Core,Snapdragon 712,4035,20.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.3,1,4,48,16
+realme,realme 5,9499.0,68.0,32,3,Octa Core,Snapdragon  665,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.0,1,4,12,13
+lenovo,lenovo k10 note,14999.0,73.0,64,4,Octa Core,Snapdragon  710,4050,18.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.2,1,3,16,16
+samsung,samsung galaxy a10s,8999.0,61.0,32,2,Octa Core,Helio  P22,4000,33.0,Fast Charging,6.2,720,1520,120.0,Punch Hole,2.0,1,2,13,8
+xiaomi,xiaomi redmi note 7s (4gb ram + 64gb),10500.0,71.0,64,4,Octa Core,Qualcomm Snapdragon 660,4000,33.0,Fast Charging,6.3,1080,2340,120.0,Punch Hole,2.2,1,2,48,13
+xiaomi,xiaomi redmi note 8,12990.0,74.0,64,4,Octa Core,Snapdragon 665,4000,18.0,Fast Charging,6.3,1080,2280,120.0,Punch Hole,2.0,1,4,48,13
+oppo,oppo a1k,7999.0,79.0,32,2,Octa Core,Helio P22,4000,33.0,Fast Charging,6.1,720,1520,120.0,Punch Hole,2.0,1,1,8,5
+samsung,samsung galaxy a70,23990.0,79.0,128,6,Octa Core,Snapdragon 675,4500,25.0,Fast Charging,6.7,1080,2400,120.0,Punch Hole,2.0,1,3,32,32
+realme,realme 3 (3gb ram + 32gb),9490.0,60.0,32,3,Octa Core,Helio P70,4230,33.0,Fast Charging,6.22,1520,720,120.0,Punch Hole,2.1,1,2,13,13
+samsung,samsung galaxy m30 (6gb ram + 128gb),14999.0,75.0,128,6,Octa Core,Exynos  7904,5000,33.0,Fast Charging,6.4,1080,2340,120.0,Punch Hole,1.8,1,3,13,16
+xiaomi,xiaomi redmi note 7,11390.0,70.0,64,4,Octa Core,Qualcomm Snapdragon 660,4000,33.0,Fast Charging,6.3,2340,1080,120.0,Punch Hole,2.2,1,2,12,13
+vivo,vivo y95,13490.0,65.0,64,4,Octa Core,Snapdragon 439,4030,33.0,Fast Charging,6.22,1520,720,120.0,Punch Hole,1.95,1,2,13,20
+infinix,infinix note 5,6859.0,61.0,32,3,Octa Core,Helio P23,4500,33.0,Fast Charging,5.99,1080,2160,120.0,Punch Hole,2.3,1,1,12,16
+xiaomi,xiaomi poco f1 (8gb ram + 256gb),17500.0,77.0,256,8,Octa Core,Snapdragon 845,4000,33.0,Fast Charging,6.18,1080,2246,120.0,Punch Hole,2.8,1,2,12,20
+nokia,nokia 6.1 plus,12999.0,67.0,64,4,Octa Core,Qualcomm Snapdragon 636,3060,33.0,Fast Charging,5.8,1080,2280,120.0,Punch Hole,1.8,1,2,16,16
+oppo,oppo a3s,8990.0,79.0,16,2,Octa Core,Snapdragon 450,4230,33.0,Fast Charging,6.2,720,1520,120.0,Punch Hole,1.8,1,2,13,8
+vivo,vivo y81,8700.0,79.0,32,3,Octa Core,Helio P22,3260,33.0,Fast Charging,6.22,1520,720,120.0,Punch Hole,2.0,1,1,13,5
+xiaomi,xiaomi redmi 6a,6690.0,79.0,16,2,Quad Core,Helio A22,3000,33.0,Fast Charging,5.45,1440,720,120.0,Punch Hole,2.0,1,1,13,5
+vivo,vivo y71 (4gb ram),18000.0,79.0,32,4,Quad Core,Snapdragon 425,3360,33.0,Fast Charging,6.0,720,1440,120.0,Punch Hole,1.4,1,1,13,5
+vivo,vivo v9,16000.0,70.0,64,4,Octa Core,Snapdragon 626,3260,33.0,Fast Charging,6.3,2280,1080,120.0,Punch Hole,2.2,1,2,16,24
+xiaomi,xiaomi redmi note 5 pro (6gb ram + 64gb),12999.0,70.0,64,6,Octa Core,Snapdragon 636,4000,33.0,Fast Charging,5.99,1080,2160,120.0,Punch Hole,1.8,1,2,12,20
+oppo,oppo f5,14990.0,68.0,64,6,Octa Core,Helio P23,3200,33.0,Fast Charging,6.0,1080,2160,120.0,Punch Hole,2.5,1,1,16,20
+vivo,vivo v7,13990.0,63.0,32,4,Octa Core,Snapdragon 450,3000,33.0,Fast Charging,5.7,720,1440,120.0,Punch Hole,1.8,1,1,16,24
+apple,apple iphone 8 plus,49900.0,68.0,64,3,Hexa Core,Apple A11,2691,33.0,Fast Charging,5.5,1080,1920,120.0,Punch Hole,2.39,1,2,12,7
+apple,apple iphone 8 plus (256gb),84900.0,69.0,256,3,Hexa Core,Apple A11,2691,33.0,Fast Charging,5.5,1080,1920,120.0,Punch Hole,2.39,1,2,12,7
+apple,apple iphone 8 (256gb),77000.0,62.0,256,2,Hexa Core,Apple A11,1821,33.0,Fast Charging,4.7,750,1334,120.0,Punch Hole,2.39,1,1,12,7
+samsung,samsung galaxy on nxt (64gb),8990.0,79.0,64,3,Octa Core,Exynos 7870,3300,33.0,Fast Charging,5.5,1920,1080,120.0,Punch Hole,1.6,1,1,13,8
+oppo,oppo f3,14990.0,62.0,64,4,Octa Core,Helio MT6750T,3200,33.0,Fast Charging,5.5,1080,1920,120.0,Punch Hole,1.5,2,1,13,16
+xiaomi,xiaomi redmi note 4 (3gb ram+32gb),7799.0,61.0,32,3,Octa Core,Snapdragon 64-bit,4100,33.0,Fast Charging,5.5,1920,1080,120.0,Punch Hole,2.0,1,1,13,5
+samsung,samsung galaxy on8,7990.0,79.0,16,3,Octa Core,Exynos 7580,3300,33.0,Fast Charging,5.5,1920,1080,120.0,Punch Hole,1.6,1,1,13,5
+vivo,vivo y15s 2015,7070.0,79.0,8,1,Quad Core,Helio MT6580,1900,33.0,Fast Charging,4.5,480,854,120.0,Punch Hole,1.3,1,1,5,2
+samsung,samsung galaxy j5,7990.0,79.0,8,2,Quad Core,Snapdragon 410,2600,33.0,Fast Charging,5.0,720,1280,120.0,Punch Hole,1.2,1,1,13,5
+blackberry,blackberry passport,23999.0,61.0,32,3,Quad Core,Snapdragon 801,3450,33.0,Fast Charging,4.5,1440,1440,120.0,Punch Hole,2.26,1,1,13,2
+xiaomi,xiaomi redmi a2 plus ( 2gb ram + 32gb),8290.0,62.0,32,2,Octa Core,Helio G36,5000,10.0,Fast Charging,6.52,720,1600,120.0,Punch Hole,2.2,1,2,8,5
+ikall,ikall s1 prime,9499.0,66.0,128,6,Quad Core,unisoc,6000,33.0,Fast Charging,6.8,720,1600,120.0,Punch Hole,1.6,1,3,13,8
+ikall,ikall z19 prime plus,8349.0,79.0,128,6, Fast Charging,1.6 GHz Processor,5000,33.0,Fast Charging,6.5,720,1600,120.0,Punch Hole,2.3,1,1,13,8
+ikall,ikall z20 (4gb ram + 64gb),7314.0,60.0,64,4,1.4 GHz Processor,Quad Core,5000,33.0,Fast Charging,6.82,720,1600,120.0,Punch Hole,2.3,1,1,13,8
