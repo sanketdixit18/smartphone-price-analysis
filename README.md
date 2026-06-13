@@ -1,4 +1,3 @@
-﻿# smartphone-price-analysis
 # Smartphone Price Analysis
 
 ## Project Overview
